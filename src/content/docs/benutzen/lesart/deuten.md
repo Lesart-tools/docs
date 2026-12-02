@@ -38,7 +38,7 @@ gelesen ist („Erst bis Z. … lesen, dann ist die Sequenz offen.“).
 In Korrigieren, Codieren und Überblick bewegt das Wählen einer Zeile den Lesestand nicht.
 Überblick zeigt alles, auch was noch im Nebel liegt.
 
-<!-- Clip | Fenster: Transkript in Deuten | Ausgang: „Nebel“ an, „gelesen bis Z. 012“ | Handlung: dreimal ↓ | Ende: drei Zeilen mehr sichtbar, „gelesen bis Z. 015“ -->
+<!-- Clip | Fenster: Transkript in Deuten | Ausgang: „Nebel“ an, „gelesen bis Z. 012“ | Handlung: dreimal ↓ | Ende: drei Zeilen mehr sichtbar, über dem Transkript „gelesen bis Z. 015“ mit ↺ daneben -->
 
 ## Eine Sequenz markieren
 
@@ -61,6 +61,11 @@ In der Werkbank:
 - „⤢ Fokus“ (Strg+Umschalt+↵, am Mac ⇧⌘↵) zeigt die Sequenz groß anstelle des
   Transkripts, mit den Analysen darunter. „↩ Transkript“ oder Esc führt zurück.
 - „Sequenz löschen …“ löscht sie. Oben erscheint eine Meldung mit „rückgängig“.
+  Eigene offene Lesarten zieht das Löschen mit zurück. Es geht nicht, solange die Sequenz
+  Lesarten oder Einträge anderer hält, oder eine eigene Lesart mit Status („trägt“,
+  „fällt weg“) oder eine, auf die sich eine andere mit „weil …“ beruft. Dann den Status
+  auf „offen“ setzen, auch bei der Lesart, die sich beruft. Lesarten anderer ziehen ihre
+  Autor:innen zurück. Zusammenführen geht trotzdem.
 
 <!-- Bild | Fenster: Werkbank | Ausgang: „Sequenz 1“ mit Lesart A, Notiz und einem Abschnitt | Handlung: keine | Ende: wie Ausgang -->
 
@@ -94,6 +99,8 @@ Darunter stehen Einträge, ohne Status.
    …“), ↵.
 2. Unter dem Abschnitt ins Feld schreiben, ↵. Das ist ein Eintrag.
 3. ✎ benennt den Abschnitt um, × entfernt ihn.
+
+<!-- Clip | Fenster: Werkbank in Deuten | Ausgang: „Sequenz 1“ ohne Abschnitte | Handlung: „+ Abschnitt“, „Beispielabschnitt 1“ tippen, ↵, „Beispieleintrag 1“ tippen, ↵ | Ende: Abschnitt „Beispielabschnitt 1“ mit einem Eintrag, daneben ✎ und × -->
 
 „⋯“ an einem Eintrag, dann „→ Lesart“, macht ihn zur Lesart. Umgekehrt geht es über „→ als Eintrag unter
 …“ an der Lesart.

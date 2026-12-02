@@ -21,6 +21,8 @@ Einladungscode.
 
 Fehlt der Server beim Starten, fragt Lesart von selbst danach.
 
+<!-- Bild | Fenster: Seite „Sitzungsserver“ | Ausgang: Lesart → „Sitzungsserver …“ | Handlung: Adresse „sitzung.example.de“ eintragen, Token-Feld verdeckt ausgefüllt | Ende: beide Felder ausgefüllt, „Übernehmen“ aktiv. Nie die echte Adresse. -->
+
 ## Starten
 
 1. Das Projekt öffnen. Sitzung → „Sitzung starten …“.
@@ -100,5 +102,7 @@ Sitzung → „Einladungscode, verlassen, beenden …“, oder oben auf die Sitz
 Nach „Sitzung verlassen“, einem Neustart oder einem Absturz: Das Projekt öffnen. Oben
 steht „Sitzung „…“ läuft noch – wieder beitreten“. Darauf klicken. Was du inzwischen
 geschrieben hast, geht mit.
+
+<!-- Bild | Fenster: obere Leiste | Ausgang: Beispielprojekt nach „Sitzung verlassen“ wieder geöffnet, Sitzung „Beispielgruppe 1“ läuft | Handlung: keine | Ende: „Sitzung „Beispielgruppe 1“ läuft noch – wieder beitreten“ neben dem Speicherstand -->
 
 Oder mit dem Einladungscode: „Sitzung beitreten …“ wie oben.

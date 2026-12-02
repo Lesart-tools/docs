@@ -41,6 +41,8 @@ Esc hebt die Markierung auf.
 
 Nur eigene Codierungen lassen sich ändern.
 
+<!-- Bild | Fenster: rechte Spalte in Codieren | Ausgang: eine Codierung „Beispielcode 1“ angeklickt | Handlung: keine | Ende: „Codierung“ mit Code, Zeilen, „von dir“, „anderer Code …“, „entfernen“ und der Zeile „Ränder: …“ -->
+
 ## Das Codesystem
 
 - **Code anlegen:** unter dem Codesystem „Code anlegen“, Namen eintragen, ↵.
@@ -80,6 +82,8 @@ Codierungen eines Codes schließen die seiner Subcodes ein.
 
 Haben mindestens zwei Personen codiert, steht über dem Transkript „alle“, „nur meine“
 und die Namen der anderen. Die Wahl gilt für Transkript, Band und Zahlen.
+
+<!-- Bild | Fenster: Kopf des Transkripts in Codieren | Ausgang: Beispielprojekt, in dem du und „Beispielperson 1“ codiert haben | Handlung: keine | Ende: Auswahl „alle“, „nur meine“, „Beispielperson 1“ über dem Transkript -->
 
 Strg+Z (am Mac ⌘Z) nimmt in Codieren den letzten Schritt an Codes und Codierungen
 zurück, nie einen aus Deuten. Mehr:
