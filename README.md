@@ -16,8 +16,8 @@ Die Seiten liegen in `src/content/docs/`, Deutsch an der Wurzel.
 
 Jeder Push baut die Anleitung, ein Push auf `main` veröffentlicht sie. Der Bau
 scheitert, wenn eine Datei die Adresse des Sitzungsservers enthält. Die Adresse
-kommt aus dem Secret `RELAY_ADDRESS`; lokal aus der gleichnamigen
-Umgebungsvariable, ohne sie wird nicht geprüft.
+kommt aus dem Secret `RELAY_ADDRESS`, fehlt es, scheitert der Bau. Lokal kommt
+sie aus der gleichnamigen Umgebungsvariable, ohne sie wird nicht geprüft.
 
 ## Lizenz
 
