@@ -39,7 +39,7 @@ Was zurückgenommen wird, hängt von der Phase ab:
 - **Codieren:** der letzte Schritt an Codes und Codierungen.
 
 Ein Schritt in Deuten wird nie in Codieren zurückgenommen, und umgekehrt. In einem
-Textfeld nimmt Strg+Z (⌘Z) nur das Getippte in diesem Feld zurück.
+Textfeld nimmt Strg+Z (am Mac ⌘Z) nur das Getippte in diesem Feld zurück.
 
 Manche Schritte melden sich über der Werkbank oder dem Codesystem, etwa „Sequenz
 gelöscht“. „rückgängig“ in der Meldung nimmt genau diesen Schritt zurück.

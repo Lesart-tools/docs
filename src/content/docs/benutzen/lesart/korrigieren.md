@@ -29,7 +29,7 @@ Diese Tasten wirken auch beim Tippen im Korrekturfeld, außer der Leertaste.
 | Anhalten, weiterspielen (eine Sekunde zurück) | Strg+K oder F4 | ⌘K oder F4 |
 | Zwei Sekunden zurück | Strg+J oder F3 | ⌘J oder F3 |
 | Auswahl von vorn, sonst die Zeile | Strg+↵ | ⌘↵ |
-| Tempo 0,5× bis 1,5× | Strg+1 bis Strg+5 | ⌘1 bis ⌘5 |
+| Tempo 0,5× · 0,75× · 1× · 1,25× · 1,5× | Strg+1 · Strg+2 · Strg+3 · Strg+4 · Strg+5 | ⌘1 · ⌘2 · ⌘3 · ⌘4 · ⌘5 |
 | Ab einem Wort abspielen | Alt-Klick auf das Wort | ⌥-Klick auf das Wort |
 
 ## Unsichere Stellen
@@ -39,6 +39,8 @@ denen noScribe eine zweite Stimme vermutet (`//`).
 
 - Zur nächsten: „Nächste unsichere Stelle“ rechts, oder Strg+G (am Mac ⌘G).
 - Zur vorigen: Strg+Umschalt+G (am Mac ⇧⌘G).
+
+<!-- Bild | Fenster: Transkript in Korrigieren | Ausgang: Beispielprojekt mit farbig markierten unsicheren Wörtern, Wiedergabe angehalten | Handlung: einmal Strg+G | Ende: blauer Rahmen auf dem nächsten unsicheren Wort, über dem Transkript „… unsichere Stellen ↓“ -->
 
 ## Wörter korrigieren
 
@@ -62,14 +64,14 @@ Mit „Mitlaufen“ (über dem Transkript) spielt Lesart nach ↵ am nächsten W
 ## Sprecher:in ändern
 
 1. Die Wörter auswählen, wie oben.
-2. Strg+Alt+1 bis Strg+Alt+9 (am Mac ⌥⌘1 bis ⌥⌘9) gibt sie der Sprecher:in an dieser
-   Stelle der Liste. Oder im Feld unter „Sprecher“ wählen.
+2. Im Feld unter „Sprecher“ die Sprecher:in anklicken. Mit der Tastatur: Strg+Alt+1 bis
+   Strg+Alt+9 (am Mac ⌥⌘1 bis ⌥⌘9) für die Sprecher:in an dieser Stelle der Liste.
 3. Jemand, den die Spracherkennung nie erkannt hat: im Feld „neue Sprecher:in …“, Namen
    eintragen.
 
 Steht im Feld noch Text, der nicht übernommen ist, geht das nicht. Erst ↵, dann zuordnen.
 
-<!-- Bild | Fenster: Korrekturfeld unter einer Zeile | Ausgang: Wörter ausgewählt, Feld offen | Handlung: keine | Ende: Feld mit „↵ übernehmen“, „Esc schließen“ und der Sprecherliste mit Tasten -->
+<!-- Bild | Fenster: Korrekturfeld unter einer Zeile | Ausgang: Wörter ausgewählt, Feld offen | Handlung: keine | Ende: Feld mit „schließen Esc“ oben rechts, der Tastenzeile „↵ übernehmen“, „Esc schließen“ und der Sprecherliste unter „Sprecher“ mit ihren Tasten -->
 
 ## Fehlende Rede
 

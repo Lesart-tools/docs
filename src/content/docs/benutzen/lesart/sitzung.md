@@ -36,7 +36,7 @@ Fehlt der Server beim Starten, fragt Lesart von selbst danach.
 6. Lesart zeigt den **Einladungscode** (`lesart:…`). „Kopieren“ und nur auf einem
    vertraulichen Weg weitergeben. Wer ihn hat, kann teilnehmen und alles lesen, bis die
    Sitzung endet.
-7. Lesart lädt Transkript, Deutung und Audio verschlüsselt hoch. Online bleiben, bis dort
+7. Lesart lädt Transkript, Deutung und Aufnahme verschlüsselt hoch. Online bleiben, bis dort
    steht: „Alles Ende-zu-Ende verschlüsselt hochgeladen.“
 8. „Weiter deuten“ schließt die Seite.
 
@@ -59,8 +59,8 @@ Fehlt der Server beim Starten, fragt Lesart von selbst danach.
      Sitzung korrigiert. Lesart übernimmt die Korrekturen, deine Deutungen bleiben.
    - „Anderes Projekt wählen …“: das Projekt liegt bei dir in einem anderen Ordner.
 
-Kommt das Audio aus der Sitzung, spielt Lesart erst, wenn es ganz da ist. Oben steht,
-wie weit es geladen ist.
+Kommt die Aufnahme aus der Sitzung, spielt Lesart erst, wenn sie ganz da ist. Oben
+steht, wie weit sie geladen ist.
 
 <!-- Bild | Fenster: Seite „Mit welchem Projekt beitreten?“ | Ausgang: Einladungscode eingefügt, kein Projekt bei der beitretenden Person | Handlung: keine | Ende: Seite mit „Aus der Sitzung holen“ und „Anderes Projekt wählen …“ -->
 
