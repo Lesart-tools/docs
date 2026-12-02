@@ -18,7 +18,21 @@ export default defineConfig({
 				{
 					label: 'Benutzen',
 					// A part per program: TranscriptEnrich and noScribePlus come with their pages.
-					items: [{ label: 'Lesart', items: [{ autogenerate: { directory: 'benutzen/lesart' } }] }],
+					items: [
+						{
+							label: 'Lesart',
+							// In the order of the work; „Erste Schritte“ is the short entry.
+							items: [
+								'benutzen/lesart/erste-schritte',
+								'benutzen/lesart/projekt',
+								'benutzen/lesart/korrigieren',
+								'benutzen/lesart/deuten',
+								'benutzen/lesart/codieren',
+								'benutzen/lesart/sitzung',
+								'benutzen/lesart/speichern',
+							],
+						},
+					],
 				},
 				// Reserved, added with their first page: „Sitzungsserver betreiben“
 				// (betreiben/) and „Entwickeln“ (entwickeln/).

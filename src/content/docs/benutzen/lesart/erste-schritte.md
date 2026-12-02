@@ -37,6 +37,7 @@ Geöffnet wird der **Ordner**, nicht eine Datei darin: „Projekt öffnen …“
 (Strg+O, am Mac ⌘O). Danach steht er unter „Zuletzt geöffnet“.
 
 Aus losen Dateien macht „Projekt anlegen …“ einen Projektordner.
+Schritt für Schritt: [Projekt öffnen und anlegen](/docs/benutzen/lesart/projekt/).
 
 Im Projektordner nichts umbenennen. Das Transkript nicht in einem anderen
 Programm bearbeiten, solange Lesart es offen hat.
@@ -47,14 +48,14 @@ Oben im Fenster wählst du die Phase.
 
 - **Korrigieren:** Wörter auswählen und neu tippen oder einem anderen Sprecher
   geben. „Wie korrigieren?“ erklärt alle Handgriffe. In einer Sitzung
-  geschlossen.
+  geschlossen. Mehr: [Korrigieren](/docs/benutzen/lesart/korrigieren/).
 - **Deuten:** Über Wörter ziehen markiert eine **Sequenz**. Ihre Notiz und deine
   Lesarten schreibst du rechts in der **Werkbank**. Das Häkchen „Nebel“ über dem
   Transkript verhüllt alles nach deinem **Lesestand**, also nach dem, was du schon
-  gelesen hast.
+  gelesen hast. Mehr: [Deuten](/docs/benutzen/lesart/deuten/).
 - **Codieren:** Wörter markieren und einen **Code** geben, wie in MAXQDA. Das
   Codesystem steht rechts. „Codierungen von ‚…‘ lesen →“ zeigt alle Codierungen
-  eines Codes.
+  eines Codes. Mehr: [Codieren](/docs/benutzen/lesart/codieren/).
 - **Überblick:** das ganze Interview mit allen Analysen, auch was im Nebel liegt.
 
 Alt-Klick (am Mac ⌥-Klick) auf ein Wort spielt ab dort.
@@ -73,6 +74,8 @@ Strg+Z (am Mac ⌘Z) nimmt den letzten Schritt zurück.
 
 „Kopie speichern unter …“ (Menü Datei) kopiert das Transkript mit allem, was
 darin gedeutet und codiert ist. Aufnahme und `lesart/` kommen nicht mit.
+
+Mehr: [Speichern, Rückgängig, Kopie](/docs/benutzen/lesart/speichern/).
 
 ## Eine Sitzung
 
@@ -103,6 +106,8 @@ Projekt nicht hat, bekommt es aus der Sitzung.
 „Sitzung beenden …“ beendet sie für alle, danach öffnet der Code nichts mehr.
 „Sitzung verlassen“ betrifft nur dich. Nach einem Absturz bietet Lesart beim
 Öffnen „Sitzung läuft noch – wieder beitreten“ an.
+
+Schritt für Schritt: [Sitzung](/docs/benutzen/lesart/sitzung/).
 
 ## Was Lesart wohin schreibt
 
