@@ -11,7 +11,8 @@ die **Werkbank**: die Sequenz, an der du arbeitest, mit Notiz, Lesarten und Absc
 
 - **Zeile wählen:** anklicken, oder ↑ ↓.
 - **Wortspur:** Ein Klick auf ein Wort zeigt rechts, wo dieselbe Stimme es vorher gesagt
-  hat. „alle Stimmen“ zeigt auch die anderen. Ein Eintrag springt dorthin. × schließt.
+  hat. „alle Stimmen“ zeigt auch die anderen. Ein Klick auf eine Fundstelle springt
+  dorthin. × schließt.
 - **Suchen:** „⌕ Suchen“ über dem Transkript, oder Strg+F (am Mac ⌘F).
 - **Sequenzen:** Das Häkchen „Sequenzen“ zeigt die Sequenzen im Transkript. Auch:
   Ansicht → „Sequenzen im Transkript“ (Strg+U, am Mac ⌘U).
@@ -34,7 +35,8 @@ nach dem Lesestand wählt, hat bis dorthin gelesen. Zurückgehen ändert nichts.
 Eine Sequenz, die über den Lesestand hinausreicht, öffnet sich erst, wenn sie ganz
 gelesen ist („Erst bis Z. … lesen, dann ist die Sequenz offen.“).
 
-Nur Deuten bewegt den Lesestand. Überblick zeigt alles, auch was noch im Nebel liegt.
+In Korrigieren, Codieren und Überblick bewegt das Wählen einer Zeile den Lesestand nicht.
+Überblick zeigt alles, auch was noch im Nebel liegt.
 
 <!-- Clip | Fenster: Transkript in Deuten | Ausgang: „Nebel“ an, „gelesen bis Z. 012“ | Handlung: dreimal ↓ | Ende: drei Zeilen mehr sichtbar, „gelesen bis Z. 015“ -->
 
@@ -45,7 +47,8 @@ Nur Deuten bewegt den Lesestand. Überblick zeigt alles, auch was noch im Nebel 
 2. Rechts steht „Neue Sequenz“ mit Zeilen, Wörtern und Dauer. Das Notizfeld hat den
    Cursor.
 3. Behalten wird die Sequenz, sobald etwas darin steht: eine Notiz (beim Verlassen des
-   Felds), eine Lesart oder ein Abschnitt. Sie heißt dann „Sequenz 1“, „Sequenz 2“ …
+   Felds), eine Lesart oder ein Abschnitt. Die Werkbank zeigt sie dann als „Sequenz“ mit
+   ihrer Nummer.
 4. Nicht behalten: „Verwerfen“. Oder Esc, solange im Feld nichts steht.
 
 <!-- Clip | Fenster: Arbeitsplatz in Deuten | Ausgang: keine Sequenz in der Hand | Handlung: über eine Zeile ziehen, „Beispiel-Lesart 1“ ins Lesartenfeld tippen, ↵ | Ende: Werkbank zeigt „Sequenz 1“ mit Lesart A -->
