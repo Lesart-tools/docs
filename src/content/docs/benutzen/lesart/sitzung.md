@@ -5,7 +5,8 @@ sidebar:
 ---
 
 In einer **Sitzung** deutet eine Interpretationsgruppe gemeinsam, jede Person in Lesart
-auf ihrem eigenen Rechner. Was über das Netz geht, ist Ende-zu-Ende verschlüsselt.
+auf ihrem eigenen Rechner. Was über das Netz geht, ist Ende-zu-Ende verschlüsselt. Der
+Server kann es nicht lesen.
 
 **Nur Testmaterial.** Solange der Datenschutz nicht geklärt ist, kommt kein vertrauliches
 Interview in eine Sitzung.
