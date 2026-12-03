@@ -3,15 +3,22 @@
 //
 //   node scripts/bilder.mjs <Ordner mit spots.json>
 //
-// A picture goes to src/assets/lesart/ (Astro turns it into WebP at build),
-// at most 1440 px wide: the column is about 720 px, so that is still sharp at
-// twice the pixels. A clip goes to public/lesart/ unchanged, with its first
-// frame as poster (<name>.webp; needs ffmpeg). The names stay as the walks
-// give them: <Seite>-<nn>-<slug>, nn the spot's place on its page.
+// spots.json is keyed by the spot's id, the word after „Bild“ or „Clip“ in
+// the page's comment `<!-- Bild <id> | … -->`. Each file takes that id as its
+// name, so a page names its media by the spot above it:
+//
+// - a picture goes to src/assets/lesart/<id>.png (Astro turns it into WebP at
+//   build), at most 1440 px wide: the column is about 720 px, so that is still
+//   sharp at twice the pixels;
+// - a clip goes to public/lesart/<id>.mp4 unchanged, with its first frame as
+//   poster <id>.webp (needs ffmpeg).
+//
+// Files in those two folders that no spot names any more are removed: the
+// folders hold the walks' media and nothing else.
 
 import { execFileSync } from 'node:child_process';
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { basename, extname, join, resolve } from 'node:path';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { basename, extname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
@@ -20,22 +27,66 @@ const PICTURES = join(ROOT, 'src/assets/lesart');
 const CLIPS = join(ROOT, 'public/lesart');
 /** The widest a picture is kept, in pixels. */
 const MAX_WIDTH = 1440;
+/** The file a walk writes for each kind. */
+const EXTENSION = { Bild: '.png', Clip: '.mp4' };
 
-/** Every spot of spots.json as { page, kind, file }, in page order. */
+/**
+ * Every spot of spots.json as { id, page, kind, file, reason }, by id. `file`
+ * is null for a spot the walks could not take; `reason` then says why.
+ */
 export function spotsOf(spots) {
-	return Object.entries(spots).flatMap(([page, list]) =>
-		list.map(({ kind, file }) => {
-			if (kind !== 'Bild' && kind !== 'Clip') throw new Error(`${file}: unbekannte Art „${kind}“`);
-			if (basename(file) !== file) throw new Error(`${file}: kein Dateiname`);
-			return { page, kind, file };
-		}),
-	);
+	return Object.entries(spots)
+		.sort(([a], [b]) => a.localeCompare(b))
+		.map(([id, { kind, page, file = null, reason = null }]) => {
+			if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) throw new Error(`„${id}“: keine Spot-ID`);
+			if (!(kind in EXTENSION)) throw new Error(`${id}: unbekannte Art „${kind}“`);
+			if (file !== null) {
+				if (basename(file) !== file) throw new Error(`${id}: „${file}“ ist kein Dateiname`);
+				if (extname(file) !== EXTENSION[kind]) throw new Error(`${id}: ${kind} als „${file}“`);
+			}
+			return { id, page, kind, file, reason };
+		});
 }
 
-/** Files under `dir` with one of `extensions` that no spot names. */
+/** The names a spot's media take in this repo: a picture's, or a clip's and its poster's. */
+export function namesOf({ id, kind }) {
+	return kind === 'Bild' ? [`${id}.png`] : [`${id}.mp4`, `${id}.webp`];
+}
+
+/** Files under `dir` with one of `extensions` that are not in `names`. */
 export function leftOver(dir, names, extensions) {
 	if (!existsSync(dir)) return [];
 	return readdirSync(dir).filter((name) => extensions.includes(extname(name)) && !names.has(name));
+}
+
+/**
+ * Every marked spot on the pages under `dir` and what follows it: { page, id,
+ * kind, next }, `next` the first line after the comment that is not blank.
+ * A spot is `<!-- Bild <id> | … -->` in .md, wrapped in `{/* … *\/}` in .mdx.
+ */
+export function spotsOnPages(dir) {
+	const pages = readdirSync(dir, { recursive: true }).filter((name) => /\.mdx?$/.test(name));
+	return pages.sort().flatMap((page) => {
+		const lines = readFileSync(join(dir, page), 'utf8').split('\n');
+		return lines.flatMap((line, at) => {
+			const spot = line.match(/<!--\s*(Bild|Clip)\s+([a-z0-9-]+)\s*\|/);
+			if (!spot) return [];
+			const next = lines.slice(at + 1).find((after) => after.trim() !== '') ?? '';
+			return [{ page, kind: spot[1], id: spot[2], next: next.trim() }];
+		});
+	});
+}
+
+/** Whether `line` shows the media of the spot { id, kind }: the picture, or the clip with its poster. */
+export function shows(line, { id, kind }) {
+	if (kind === 'Bild') return new RegExp(`^!\\[[^\\]]+\\]\\([./]*assets/lesart/${id}\\.png\\)$`).test(line);
+	return (
+		line.startsWith('<video ') &&
+		line.includes(` src="/docs/lesart/${id}.mp4"`) &&
+		line.includes(` poster="/docs/lesart/${id}.webp"`) &&
+		line.includes(' preload="none"') &&
+		/ aria-label="[^"]+"/.test(line)
+	);
 }
 
 /** Narrowed to MAX_WIDTH if wider; otherwise recompressed losslessly, or copied if that is not smaller. */
@@ -48,7 +99,13 @@ async function copyPicture(from, to) {
 	writeFileSync(to, narrowed || png.length < original.length ? png : original);
 }
 
-/** Why the copy cannot start, as one line, or null: ffmpeg, spots.json and every file it names. */
+async function copyClip(from, to) {
+	copyFileSync(from, to);
+	const frame = execFileSync('ffmpeg', ['-v', 'error', '-i', from, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-']);
+	await sharp(frame).webp({ quality: 80 }).toFile(to.replace(/\.mp4$/, '.webp'));
+}
+
+/** Why the copy cannot start, as one line, or null: ffmpeg, spots.json, every spot taken and its file there. */
 function whyNot(dir) {
 	try {
 		execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' });
@@ -63,14 +120,10 @@ function whyNot(dir) {
 	} catch (error) {
 		return `spots.json nicht lesbar: ${error.message}`;
 	}
+	const untaken = spots.filter(({ file }) => file === null).map(({ id, reason }) => `${id} (${reason ?? 'ohne Grund'})`);
+	if (untaken.length > 0) return `Nicht aufgenommen: ${untaken.join(', ')}`;
 	const missing = spots.filter(({ file }) => !existsSync(join(dir, file))).map(({ file }) => file);
 	return missing.length > 0 ? `In ${dir} fehlen: ${missing.join(', ')}` : null;
-}
-
-async function copyClip(from, to) {
-	copyFileSync(from, to);
-	const frame = execFileSync('ffmpeg', ['-v', 'error', '-i', from, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-']);
-	await sharp(frame).webp({ quality: 80 }).toFile(to.replace(/\.mp4$/, '.webp'));
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -88,13 +141,23 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 	const spots = spotsOf(JSON.parse(readFileSync(join(dir, 'spots.json'), 'utf8')));
 	mkdirSync(PICTURES, { recursive: true });
 	mkdirSync(CLIPS, { recursive: true });
-	for (const { kind, file } of spots) {
-		const from = join(dir, file);
-		if (kind === 'Bild') await copyPicture(from, join(PICTURES, file));
-		else await copyClip(from, join(CLIPS, file));
-		console.log(`${kind} ${file}`);
+	for (const spot of spots) {
+		const from = join(dir, spot.file);
+		const [name] = namesOf(spot);
+		if (spot.kind === 'Bild') await copyPicture(from, join(PICTURES, name));
+		else await copyClip(from, join(CLIPS, name));
+		console.log(`${spot.kind} ${name}`);
 	}
-	const names = new Set(spots.flatMap(({ file }) => [file, file.replace(/\.mp4$/, '.webp')]));
-	const stale = [...leftOver(PICTURES, names, ['.png']), ...leftOver(CLIPS, names, ['.mp4', '.webp'])];
-	if (stale.length > 0) console.warn(`Von keinem Spot genannt (löschen?): ${stale.join(', ')}`);
+	const names = new Set(spots.flatMap(namesOf));
+	const stale = [
+		...leftOver(PICTURES, names, ['.png']).map((name) => join(PICTURES, name)),
+		...leftOver(CLIPS, names, ['.mp4', '.webp']).map((name) => join(CLIPS, name)),
+	];
+	for (const path of stale) {
+		rmSync(path);
+		console.log(`entfernt ${relative(ROOT, path)}`);
+	}
+	const marked = new Set(spotsOnPages(join(ROOT, 'src/content/docs')).map(({ id }) => id));
+	const unmarked = spots.filter(({ id }) => !marked.has(id)).map(({ id }) => id);
+	if (unmarked.length > 0) console.warn(`Auf keiner Seite markiert: ${unmarked.join(', ')}`);
 }

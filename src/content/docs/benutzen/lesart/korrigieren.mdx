@@ -34,7 +34,7 @@ Sitzung.“
 
 {/* <!-- Bild korrigieren-arbeitsplatz | Fenster: Arbeitsplatz in Korrigieren | Ausgang: Beispielprojekt offen, Phase Korrigieren, „Wie korrigieren“ zu | Handlung: keine | Ende: Tastenzeile über dem Transkript, rechts der Korrekturgang --> */}
 
-![Arbeitsplatz in Korrigieren: links das Transkript, darüber die Tastenzeile und „Wie korrigieren“; rechts der Player und der Korrekturgang mit „Nächste unsichere Stelle“ und „Korrektur abschließen“.](../../../../assets/lesart/korrigieren-01-arbeitsplatz.png)
+![Arbeitsplatz in Korrigieren: links das Transkript, darüber „63 unsichere Stellen ↓“, die Tastenzeile und „? Wie korrigieren“; rechts der Player und der Korrekturgang mit „Nächste unsichere Stelle“, „Zeilennummern noch nicht fest.“ und „Korrektur abschließen“.](../../../../assets/lesart/korrigieren-arbeitsplatz.png)
 
 Die Tasten zum Hören wirken auch, während du im Korrekturfeld tippst. Sie stehen unter
 [Hören](/docs/benutzen/lesart/fenster/#hören).
@@ -52,7 +52,7 @@ Strg+G führt auch zu offenen [Korrekturhinweisen](#korrekturhinweise).
 
 {/* <!-- Bild korrigieren-unsichere-stelle | Fenster: Transkript in Korrigieren | Ausgang: Beispielprojekt mit farbig markierten unsicheren Wörtern, Wiedergabe angehalten | Handlung: einmal Strg+G | Ende: blauer Rahmen auf dem nächsten unsicheren Wort, über dem Transkript „… unsichere Stellen ↓“ --> */}
 
-![Transkript in Korrigieren: blauer Rahmen um ein unsicheres, farbiges Wort; darüber „63 unsichere Stellen ↓“.](../../../../assets/lesart/korrigieren-02-unsichere-stelle.png)
+![Transkript in Korrigieren: blauer Rahmen um das unsichere, farbige Wort „und“ in Zeile 006; darüber „63 unsichere Stellen ↓“.](../../../../assets/lesart/korrigieren-unsichere-stelle.png)
 
 ## Wörter korrigieren
 
@@ -80,15 +80,18 @@ weiter.
 
 {/* <!-- Clip korrigieren-woerter-korrigieren | Fenster: Transkript in Korrigieren, eine Zeile mit einem falsch erkannten Wort | Ausgang: Wiedergabe läuft | Handlung: Leertaste hält an, Umschalt+→ wählt zwei Wörter, ↵ öffnet das Feld, Wort richtig tippen, ↵ | Ende: korrigiertes Wort in der Zeile, oben „Änderungen noch nicht geschrieben“ --> */}
 
-<video src="/docs/lesart/korrigieren-03-woerter-korrigieren.mp4" poster="/docs/lesart/korrigieren-03-woerter-korrigieren.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Wiedergabe anhalten, Wörter auswählen, im Feld richtig tippen, mit ↵ übernehmen. Oben steht danach „Änderungen noch nicht geschrieben“."></video>
+<video src="/docs/lesart/korrigieren-woerter-korrigieren.mp4" poster="/docs/lesart/korrigieren-woerter-korrigieren.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Wiedergabe in Zeile 005 mit der Leertaste anhalten, mit ⇧→ zwei Wörter auswählen, ↵ öffnet das Korrekturfeld, das Wort richtig tippen, ↵. In der Zeile steht danach das korrigierte Wort, oben „Änderungen noch nicht geschrieben“, rechts „1 Wort korrigiert“."></video>
 
 ## Sprecher:in ändern
 
 <Steps>
 
 1. Wähle die Wörter aus, wie oben.
-2. Öffne im Korrekturfeld rechts unten bei „Sprecher“ die Liste und wähle die Sprecher:in.
-   Jeder Eintrag nennt seine Taste, etwa „S00 Strg+Alt+1“.
+2. Ordne sie der Sprecher:in zu:
+   - Mit der Tastatur drückst du die Taste der Sprecher:in, etwa Strg+Alt+2, am Mac ⌥⌘2,
+     für die zweite in der Liste. Das Korrekturfeld muss dafür nicht offen sein.
+   - Im Korrekturfeld öffnest du rechts unten bei „Sprecher“ die Liste und wählst die
+     Sprecher:in. Jeder Eintrag nennt seine Taste, etwa „S00 Strg+Alt+1“.
 3. Spricht jemand, den die Spracherkennung nie erkannt hat, wähle in derselben Liste „neue
    Sprecher:in …“. Trage den Namen ein und drücke ↵.
 
@@ -105,9 +108,15 @@ Textfeld tippen sie ein Zeichen. Am Mac sind es ⌥⌘1 bis ⌥⌘9. Sie wirken 
 
 {/* <!-- Bild korrigieren-korrekturfeld | Fenster: Korrekturfeld unter einer Zeile | Ausgang: Wörter ausgewählt, Feld offen | Handlung: keine | Ende: Feld mit „schließen Esc“ oben rechts, der Tastenzeile „↵ übernehmen“, „Esc schließen“ und rechts unten „Sprecher“ mit der Auswahlliste („S00 ⌥⌘1“) --> */}
 
-![Korrekturfeld unter einer Zeile: der ausgewählte Text im Feld, oben rechts „schließen Esc“, darunter „↵ übernehmen“ und „Esc schließen“, rechts unten „Sprecher“ mit der Auswahlliste „S00 ⌥⌘1“.](../../../../assets/lesart/korrigieren-04-korrekturfeld.png)
+![Korrekturfeld unter Zeile 004: oben „Korrektur S00 innerhalb einer Zeile“, der ausgewählte Text im Feld, oben rechts „schließen Esc“, darunter „↵ übernehmen“, „Esc schließen“, „⌘K Pause/weiter“ und „⌘↵ von vorn“, rechts unten „Sprecher“ mit der Auswahlliste „S00 ⌥⌘1“.](../../../../assets/lesart/korrigieren-korrekturfeld.png)
 
-{/* <!-- Clip korrigieren-sprecher-aendern | Fenster: Transkript in Korrigieren | Ausgang: eine Zeile von S00, Wiedergabe angehalten | Handlung: ein Wort anklicken, Umschalt+→ für ein zweites Wort, Strg+Alt+2 (am Mac ⌥⌘2) | Ende: die beiden Wörter gehören der zweiten Sprecher:in der Liste (S01), im Transkript mit ihrem Kürzel --> */}
+{/* <!-- Clip korrigieren-sprecher-aendern | Fenster: Transkript in Korrigieren | Ausgang: Zeile 007 gewählt, darunter Zeile 008 von S00, Wiedergabe angehalten | Handlung: ↓ setzt den Rahmen auf das erste Wort von Zeile 008, Umschalt+→ nimmt das zweite dazu, Strg+Alt+2 (am Mac ⌥⌘2) | Ende: die beiden Wörter gehören der zweiten Sprecher:in der Liste (S01), im Transkript mit ihrem Kürzel --> */}
+
+<video src="/docs/lesart/korrigieren-sprecher-aendern.mp4" poster="/docs/lesart/korrigieren-sprecher-aendern.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Zeile 007 gewählt. ↓ setzt den blauen Rahmen auf „Ist“, das erste Wort von Zeile 008, ⇧→ nimmt „das“ dazu, ⌥⌘2. Die beiden Wörter gehören danach S01 und stehen als „[S01: Ist das]“ in der Zeile von S00."></video>
+
+Im Clip ist Zeile 007 gewählt. ↓ setzt den blauen Rahmen auf das erste Wort von Zeile 008,
+Umschalt+→, am Mac ⇧→, nimmt das zweite dazu. Strg+Alt+2, am Mac ⌥⌘2, gibt beide S01.
+In der Zeile von S00 stehen sie danach als „[S01: …]“.
 
 ## Fehlende Rede
 
@@ -128,7 +137,7 @@ der Pause. Sonst steht es in der Mitte.
 
 {/* <!-- Clip korrigieren-pause-einfuegen | Fenster: Transkript in Korrigieren, eine Pausenzeile | Ausgang: Pausenzeile gewählt | Handlung: ↵, „mhm“ tippen, Sprecher:in wählen, „einfügen“ | Ende: „mhm“ mit der Sprecher:in in der Pausenzeile selbst, keine neue Zeile --> */}
 
-<video src="/docs/lesart/korrigieren-05-pause-einfuegen.mp4" poster="/docs/lesart/korrigieren-05-pause-einfuegen.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Pausenzeile wählen, ↵, unter „In der Pause gesprochen“ „mhm“ tippen, Sprecher:in wählen, „einfügen“. Das Wort steht danach in der Pausenzeile."></video>
+<video src="/docs/lesart/korrigieren-pause-einfuegen.mp4" poster="/docs/lesart/korrigieren-pause-einfuegen.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Pausenzeile 003 gewählt, darunter „+ Hier wurde gesprochen“. ↵, unter „In der Pause gesprochen“ „mhm“ tippen, S01 wählen, „einfügen“. „mhm“ steht danach mit S01 in Zeile 003 selbst, zwischen zwei Pausen."></video>
 
 ### Mitten in einer Zeile
 
@@ -147,6 +156,8 @@ drücke ↵.
 
 {/* <!-- Bild korrigieren-hinweis-setzen | Fenster: Transkript in Deuten | Ausgang: Zeile 008 gewählt | Handlung: „Fehler im Transkript …“ klicken, „Beispielhinweis 1“ tippen | Ende: Feld unter der Zeile mit „Beispielhinweis 1“ und „Hinweis setzen“ --> */}
 
+![Zeile 008 in Deuten gewählt, darunter das Feld mit „Beispielhinweis 1“, daneben „Hinweis setzen ↵“ und „Abbrechen“.](../../../../assets/lesart/korrigieren-hinweis-setzen.png)
+
 So erledigst du einen Hinweis in Korrigieren: Rechts unter „Korrekturhinweise“ steht jeder
 offene Hinweis. Über dem Transkript führt „Korrekturhinweise (…) ↓“ zum nächsten. Ein Klick
 auf einen Hinweis springt zu seiner Zeile. Hast du die Stelle korrigiert, klicke auf
@@ -154,7 +165,7 @@ auf einen Hinweis springt zu seiner Zeile. Hast du die Stelle korrigiert, klicke
 
 {/* <!-- Bild korrigieren-korrekturhinweise | Fenster: rechte Spalte in Korrigieren | Ausgang: ein offener Hinweis „Beispielhinweis 1“ | Handlung: keine | Ende: Liste „Korrekturhinweise (1)“ mit „erledigt“ und „verworfen“ --> */}
 
-![Rechte Spalte in Korrigieren: „Korrekturhinweise (1)“ mit „Beispielhinweis 1“ und seiner Zeile, darunter „erledigt“ und „verworfen“.](../../../../assets/lesart/korrigieren-06-korrekturhinweise.png)
+![Korrekturgang in Korrigieren: unter „Korrekturhinweise (1)“ der Hinweis „Beispielhinweis 1“ zu Z. 008 von Beispielperson 2, darunter „erledigt“ und „verworfen“.](../../../../assets/lesart/korrigieren-korrekturhinweise.png)
 
 ## Zeilennummern festlegen
 
@@ -180,7 +191,7 @@ Eine Sitzung startet nur mit festen Zeilennummern.
 
 {/* <!-- Bild korrigieren-zeilennummern-fest | Fenster: rechte Spalte in Korrigieren | Ausgang: „Korrektur abschließen“ geklickt | Handlung: keine | Ende: „Zeilennummern fest.“ und „Zeilennummern freigeben …“ --> */}
 
-![Rechte Spalte in Korrigieren: „Zeilennummern fest.“ und der Knopf „Zeilennummern freigeben …“.](../../../../assets/lesart/korrigieren-07-zeilennummern-fest.png)
+![Korrekturgang in Korrigieren: unten „Zeilennummern fest.“ mit einer kurzen Erklärung und dem Knopf „Zeilennummern freigeben …“.](../../../../assets/lesart/korrigieren-zeilennummern-fest.png)
 
 ## Rückgängig
 
