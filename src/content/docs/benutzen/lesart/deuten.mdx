@@ -1,0 +1,256 @@
+---
+title: Deuten
+description: Sequenz für Sequenz lesen, Sequenzen markieren und in der Werkbank Notiz, Lesarten und Abschnitte schreiben.
+sidebar:
+  label: Deuten
+---
+
+import { Aside, Steps } from '@astrojs/starlight/components';
+
+In **Deuten** liest du das Transkript [Sequenz](/docs/benutzen/lesart/begriffe/#sequenz)
+für Sequenz und deutest es. Rechts steht die
+[Werkbank](/docs/benutzen/lesart/begriffe/#werkbank). Sie hält die Sequenz, an der du
+arbeitest, mit ihrer Notiz, ihren Lesarten und Abschnitten.
+
+## Lesen
+
+Wie du Zeilen wählst, suchst und hörst, steht unter
+[Das Fenster und Hören](/docs/benutzen/lesart/fenster/). In Deuten kommt dazu:
+
+- **„Sequenzen“:** Ist das Häkchen über dem Transkript gesetzt, zeigt das Transkript die
+  Sequenzen: Balken unter den Wörtern und Marken an den Grenzen. Gestapelte Balken heißen:
+  Hier liegen mehrere Sequenzen übereinander. Im Menü Ansicht schaltet „Sequenzen im
+  Transkript“ dasselbe (Strg+U, am Mac ⌘U).
+- **„Redezüge“:** Ist das Häkchen gesetzt, zeigt das Band unter dem Transkript, wer wann
+  spricht. Siehe [Das Band](/docs/benutzen/lesart/fenster/#das-band).
+
+### Wortspur
+
+Ein Klick auf ein Wort öffnet rechts über der Werkbank die
+[Wortspur](/docs/benutzen/lesart/begriffe/#wortspur). Sie zeigt, wo dieselbe Stimme das
+Wort vorher gesagt hat, die jüngste Stelle zuerst.
+
+- „alle Stimmen“ zeigt auch die Stellen der anderen Stimmen. „nur S00“ zeigt wieder nur
+  die eine Stimme.
+- Ein Klick auf eine Fundstelle springt dorthin. „↩ zurück zu …“ führt zurück, wo du
+  vorher warst.
+- Unter den Fundstellen stehen verwandte Formen des Worts. Ein Klick auf eine Form springt
+  zu ihrer jüngsten Stelle.
+- × schließt die Wortspur.
+
+{/* <!-- Clip deuten-wortspur | Fenster: Arbeitsplatz in Deuten | Ausgang: Zeile 020 gewählt, keine Wortspur offen | Handlung: in Zeile 020 auf ein Wort klicken, das die Stimme schon früher gesagt hat (etwa „Jahre“), „alle Stimmen“ klicken, auf die erste Fundstelle klicken, „↩ zurück zu Z. 020“ klicken | Ende: wieder Zeile 020, die Wortspur offen mit „alle Stimmen“ --> */}
+
+## Nebel und Lesestand
+
+Der [Lesestand](/docs/benutzen/lesart/begriffe/#lesestand) zeigt, wie weit du gelesen hast.
+Er geht nur vorwärts. Wählst du eine Zeile nach dem Lesestand, hast du bis dorthin
+gelesen. Gehst du zurück, ändert das nichts.
+
+Der [Nebel](/docs/benutzen/lesart/begriffe/#nebel) verhüllt, was nach dem Lesestand kommt.
+So deutest du jede Sequenz, ohne zu wissen, was folgt.
+
+<Steps>
+
+1. Hake über dem Transkript „Nebel“ an. Was nach dem Lesestand kommt, ist verhüllt: im
+   Text, im Band und in den Analysen.
+
+   {/* <!-- Bild deuten-nebel-an | Fenster: Transkript in Deuten | Ausgang: „Nebel“ aus, Zeile 012 zuletzt gelesen | Handlung: „Nebel“ anhaken | Ende: Zeilen bis 012 sichtbar, darunter „Noch nicht gelesen · … Zeilen · ↓ liest die nächste“, über dem Transkript „gelesen bis Z. 012“ mit ↺ --> */}
+
+2. Lies weiter. Drücke ↓ auf der letzten gelesenen Zeile, oder klicke auf „Noch nicht
+   gelesen · … · ↓ liest die nächste“. In der Werkbank führt „Weiterlesen ↓“ zur Zeile
+   nach der Sequenz.
+3. Neben „Nebel“ steht „gelesen bis Z. …“. ↺ setzt den Lesestand auf den Anfang zurück.
+
+</Steps>
+
+Eine Sequenz, die über den Lesestand hinausreicht, öffnet sich erst, wenn du sie ganz
+gelesen hast. Bis dahin steht in der Werkbank „Erst bis Z. … lesen, dann ist die Sequenz
+offen.“
+
+{/* <!-- Clip deuten-nebel-weiterlesen | Fenster: Transkript in Deuten | Ausgang: „Nebel“ an, „gelesen bis Z. 012“ | Handlung: dreimal ↓ | Ende: drei Zeilen mehr sichtbar, über dem Transkript „gelesen bis Z. 015“ mit ↺ daneben --> */}
+
+<video src="/docs/lesart/deuten-01-nebel-weiterlesen.mp4" poster="/docs/lesart/deuten-01-nebel-weiterlesen.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Nebel an, dreimal ↓. Drei Zeilen mehr sind sichtbar, über dem Transkript steht „gelesen bis Z. 015“."></video>
+
+<Aside>
+Nur in Deuten bewegt das Wählen einer Zeile den Lesestand. In Korrigieren, Codieren und
+Überblick bleibt er, wo er ist. Überblick zeigt alles, auch was noch im Nebel liegt.
+</Aside>
+
+## Eine Sequenz markieren
+
+<Steps>
+
+1. Ziehe im Transkript über die Wörter. Für ein einzelnes Wort ziehe innerhalb des Worts.
+2. Rechts steht „Neue Sequenz“ mit ihren Zeilen, der Zahl der Wörter und der Dauer. Der
+   Cursor steht im Feld „Notiz“.
+3. Schreibe etwas hinein: eine Notiz, eine Lesart oder einen Abschnitt. Sobald etwas darin
+   steht, behält Lesart die Sequenz. Eine Notiz zählt, sobald du das Feld verlässt. Die
+   Werkbank zeigt die Sequenz dann als „Sequenz“ mit ihrer Nummer.
+
+</Steps>
+
+Willst du die Sequenz nicht behalten, klicke auf „Verwerfen“. Esc tut dasselbe, solange
+im Feld nichts steht.
+
+{/* <!-- Clip deuten-sequenz-markieren | Fenster: Arbeitsplatz in Deuten | Ausgang: keine Sequenz in der Hand | Handlung: über eine Zeile ziehen, „Beispiel-Lesart 1“ ins Lesartenfeld tippen, ↵ | Ende: Werkbank zeigt „Sequenz 1“ mit Lesart A --> */}
+
+<video src="/docs/lesart/deuten-02-sequenz-markieren.mp4" poster="/docs/lesart/deuten-02-sequenz-markieren.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Über eine Zeile ziehen, „Beispiel-Lesart 1“ ins Lesartenfeld tippen, ↵. Die Werkbank zeigt „Sequenz 1“ mit Lesart A."></video>
+
+## Die Werkbank
+
+Wählst du eine Zeile in einer Sequenz, liegt diese Sequenz in der Werkbank. Oben steht
+„Sequenz“ mit ihrer Nummer, ihren Zeilen, der Zahl der Wörter und der Dauer. Darunter
+steht ihr Text.
+
+- ‹ und › führen zur vorigen und zur nächsten Sequenz.
+- ▶ spielt die Sequenz, „↺ von vorn“ spielt sie von vorn. Ist „Wiederholen“ gedrückt,
+  spielt sie immer wieder.
+- „⤢ Fokus“ zeigt die Sequenz groß anstelle des Transkripts, siehe [Fokus](#fokus).
+- „Weiterlesen ↓“ führt zur Zeile nach der Sequenz. Dort markierst du die nächste.
+- „Sequenz löschen“ löscht die Sequenz, siehe [Sequenz löschen](#sequenz-löschen).
+- Unter „Bisher“ stehen die Sequenzen vor dieser. Ein Klick öffnet eine. „alle …“ zeigt
+  alle.
+
+{/* <!-- Bild deuten-werkbank | Fenster: Werkbank | Ausgang: „Sequenz 1“ mit Lesart A, Notiz und einem Abschnitt | Handlung: keine | Ende: wie Ausgang --> */}
+
+![Werkbank mit „Sequenz 1“: ihr Text mit ▶, „von vorn“ und „Wiederholen“; Lesart A „Beispiel-Lesart 1“ mit „offen“, „trägt“, „fällt weg“; die Notiz „Beispielnotiz 1“; der Abschnitt „Beispielabschnitt 1“ mit einem Eintrag.](../../../../assets/lesart/deuten-03-werkbank.png)
+
+### Fokus
+
+„⤢ Fokus“ (Strg+Umschalt+↵, am Mac ⇧⌘↵) zeigt die Sequenz groß anstelle des
+Transkripts, mit den Analysen darunter. Oben wählst du die Darstellung: „Text“ oder
+„Partitur“. Die [Partitur](/docs/benutzen/lesart/begriffe/#partitur) zeigt eine Spur je
+Stimme, jedes Wort an seiner Zeit. Notiz, Lesarten und Abschnitte bleiben in der Werkbank.
+„↩ Transkript“ in der Werkbank, „↩ zum Transkript“ im Fokus oder Esc führen zurück.
+
+{/* <!-- Bild deuten-fokus | Fenster: Arbeitsplatz in Deuten mit offenem Fokus | Ausgang: „Sequenz 1“ in der Werkbank | Handlung: „⤢ Fokus“ klicken, „Partitur“ wählen | Ende: Sequenz 1 groß als Partitur, eine Spur je Stimme, darunter die Analysen; rechts die Werkbank mit „↩ Transkript“ --> */}
+
+### Sequenz löschen
+
+„Sequenz löschen“ löscht die Sequenz. Oben in der Spalte erscheint eine Meldung mit
+„rückgängig“. Deine eigenen Lesarten, die noch „offen“ sind, zieht das Löschen mit
+zurück.
+
+<Aside type="caution" title="Wann Löschen nicht geht">
+Du kannst eine Sequenz nicht löschen, solange eines davon zutrifft:
+
+- Sie hält Lesarten oder Einträge von anderen.
+- Sie hält eine eigene Lesart mit Status („trägt“ oder „fällt weg“).
+- Sie hält eine Lesart, auf die sich eine andere mit „weil …“ beruft.
+
+Die Meldung nennt die Lesarten, die du dafür wieder auf „offen“ setzen musst. Lesarten und
+Einträge von anderen ziehen nur ihre Autor:innen zurück. Zusammenführen geht trotzdem,
+siehe [Sequenzen ändern](#sequenzen-ändern).
+</Aside>
+
+## Notiz
+
+Unter „Notiz“ steht eine freie [Notiz](/docs/benutzen/lesart/begriffe/#notiz) zur Sequenz.
+Sie gehört der ganzen [Interpretationsgruppe](/docs/benutzen/lesart/begriffe/#interpretationsgruppe)
+und trägt keinen Namen. Lesart speichert sie, während du tippst.
+
+## Lesarten
+
+<Steps>
+
+1. Schreibe unter „Lesarten“ ins Feld „eine Lesart … ↵“ und drücke ↵.
+2. Die [Lesart](/docs/benutzen/lesart/begriffe/#lesart) bekommt einen Buchstaben (A, B …)
+   und deinen Namen.
+3. Setze ihren Status: „offen“, „trägt“ oder „fällt weg“. Bei „trägt“ und „fällt weg“
+   fragt Lesart „weil …“. Gib eine Stelle an (Z. … – …), eine andere Lesart oder beides,
+   und klicke auf „setzen“. Willst du keine Begründung angeben, klicke auf „ohne
+   Begründung“.
+
+</Steps>
+
+Die Begründung steht danach neben dem Status, etwa „weil B · Z. 013 →“. Ein Klick auf den
+Buchstaben oder die Zeile springt dorthin. Die Diskussion dazu gehört in die Notiz.
+
+{/* <!-- Bild deuten-lesart-faellt-weg | Fenster: Lesarten in der Werkbank | Ausgang: Lesart A „fällt weg“ geklickt | Handlung: keine | Ende: Abfrage „A fällt weg, weil …“ mit Stelle, „setzen“, „ohne Begründung“ --> */}
+
+![Lesart A nach Klick auf „fällt weg“: Abfrage „A fällt weg, weil …“ mit einer Stelle, „setzen“, „ohne Begründung“ und „abbrechen“.](../../../../assets/lesart/deuten-04-lesart-faellt-weg.png)
+
+{/* <!-- Clip deuten-lesart-weil | Fenster: Lesarten in der Werkbank | Ausgang: „Sequenz 2“ mit den Lesarten A „Beispiel-Lesart 1“ und B „Beispiel-Lesart 2“, beide „offen“ | Handlung: bei A „trägt“ klicken, die vorbelegte Stelle lassen, Lesart B wählen, „setzen“ | Ende: A „trägt“ mit „weil B · Z. … →“ daneben, bei B „← A“ --> */}
+
+Mehr an einer Lesart:
+
+- **Eigenen Text ändern:** Klicke auf die Lesart.
+- **„⋯“ an der Lesart:** „Kurznamen geben“, „→ als Eintrag unter …“ (in einen Abschnitt)
+  und „zurückziehen“.
+- **Zurückziehen** geht nur bei eigenen Lesarten, solange sie „offen“ sind.
+
+Hast du die Sequenz vorher geteilt, bietet „⋯“ auch „→ in die zweite Hälfte“ oder „→ in
+die erste Hälfte“ an.
+
+Über den Lesarten steht „Zu prüfen“, sobald eine frühere Sequenz Lesarten hat. Dort stehen
+die Lesarten der letzten solchen Sequenz. Prüfe, ob die neue Stelle sie stützt oder ob eine
+wegfällt.
+
+## Abschnitte
+
+Ein [Abschnitt](/docs/benutzen/lesart/begriffe/#abschnitt) ist ein Teil der Deutung, den du
+selbst benennst, etwa „Was fehlt“. Darunter stehen
+[Einträge](/docs/benutzen/lesart/begriffe/#eintrag). Ein Eintrag hat keinen Status.
+
+<Steps>
+
+1. Klicke auf „+ Abschnitt“. Lesart schlägt Namen vor, die es in dieser
+   Interpretationsgruppe schon gibt. Wähle einen, oder trage einen eigenen Namen ein
+   („Name des Abschnitts …“) und drücke ↵.
+2. Schreibe unter dem Abschnitt ins Feld und drücke ↵. Das ist ein Eintrag.
+3. ✎ benennt den Abschnitt um, × entfernt ihn.
+
+</Steps>
+
+{/* <!-- Clip deuten-abschnitt | Fenster: Werkbank in Deuten | Ausgang: „Sequenz 1“ ohne Abschnitte | Handlung: „+ Abschnitt“, „Beispielabschnitt 1“ tippen, ↵, „Beispieleintrag 1“ tippen, ↵ | Ende: Abschnitt „Beispielabschnitt 1“ mit einem Eintrag, daneben ✎ und × --> */}
+
+<video src="/docs/lesart/deuten-05-abschnitt.mp4" poster="/docs/lesart/deuten-05-abschnitt.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: „+ Abschnitt“, „Beispielabschnitt 1“ tippen, ↵, „Beispieleintrag 1“ tippen, ↵. Der Abschnitt steht mit einem Eintrag in der Werkbank."></video>
+
+Ein Eintrag wird zur Lesart: Klicke am Eintrag auf „⋯“ und dann auf „→ Lesart“. Umgekehrt
+machst du eine Lesart mit „→ als Eintrag unter …“ zum Eintrag.
+
+{/* <!-- Clip deuten-eintrag-zu-lesart | Fenster: Werkbank in Deuten | Ausgang: „Sequenz 1“ mit Abschnitt „Beispielabschnitt 1“ und dem Eintrag „Beispieleintrag 1“ | Handlung: „⋯“ am Eintrag, „→ Lesart“ | Ende: „Beispieleintrag 1“ steht als Lesart unter „Lesarten“, der Abschnitt ist leer --> */}
+
+## Was die Analysen sagen
+
+Unter der Werkbank steht „Was sagen die Analysen zu dieser Sequenz?“. Ein Klick klappt die
+Analysen auf. Sie vergleichen jede Stimme in der Sequenz mit dem, was sie sonst sagt:
+„mit vorher“ nur mit dem, was vor der Sequenz kommt, „mit ganzem Interview“ mit allem,
+auch Ungelesenem. Liegt keine Sequenz in der Werkbank, heißt die Zeile „Was sagen die
+Analysen zu dieser Zeile?“.
+
+## Sequenzen ändern
+
+Unter der Werkbank öffnet „Apparat zu Zeile …“ die Daten der gewählten Zeile. Unter
+„Sequenzen“ steht jede Sequenz auf dieser Zeile: „Sequenz 1“ usw. wie in der Werkbank, ihre
+Zeilen, Anfang und Ende in Sekunden, darunter ihre ersten Wörter und ihre Notiz.
+
+- **Spanne ändern:** Markiere im Transkript die neuen Wörter. Klicke dann im Apparat bei
+  der Sequenz auf „Grenzen übernehmen“.
+- **Teilen:** Klicke auf ein Wort in der Sequenz und dann auf „Hier teilen“. Lesart teilt
+  vor diesem Wort. Notiz und Lesarten bleiben beim ersten Teil.
+- **Zusammenführen:** Hake bei den Sequenzen dieser Zeile „zusammenführen“ an. Klicke dann
+  auf „2 Sequenzen zusammenführen“ (oder mehr). Sie gehen in der frühesten auf.
+- **Löschen:** Klicke auf „Löschen“.
+
+{/* <!-- Bild deuten-apparat-zusammenfuehren | Fenster: rechte Spalte in Deuten, „Apparat zu Zeile …“ aufgeklappt | Ausgang: zwei Sequenzen auf der gewählten Zeile, jede mit „Sequenz n“, Zeile und ersten Wörtern, beide „zusammenführen“ angehakt | Handlung: keine | Ende: „2 Sequenzen zusammenführen“ unter den Sequenzen --> */}
+
+![Apparat, Teil „Sequenzen“: „Sequenz 1“ und „Sequenz 2“ auf derselben Zeile, je mit Zeiten, ersten Wörtern, Notiz, „Grenzen übernehmen“, „Hier teilen“, „Löschen“ und angehaktem „zusammenführen“; darunter „2 Sequenzen zusammenführen“.](../../../../assets/lesart/deuten-06-apparat-zusammenfuehren.png)
+
+### Wenn sich die Wörter ändern
+
+Ändert eine Korrektur später die Wörter einer Sequenz, steht in der Werkbank „Wortlaut seit
+der Deutung geändert“. Darunter steht, wo vorhanden, was die Spracherkennung ursprünglich
+erkannt hat („ursprünglich erkannt“).
+„Wortlaut bestätigen“ nimmt die Wörter, wie sie jetzt dastehen, als die, auf die sich die
+Deutung bezieht.
+
+Haben zwei die Spanne einer Sequenz getrennt gesetzt, kann die Sequenz nicht mehr alles
+abdecken, was in sie zusammengeführt wurde. Dann steht in der Werkbank „Spanne deckt nicht
+alles Zusammengeführte ab“. „Spanne erweitern“ dehnt die Sequenz über alles
+Zusammengeführte.
+
+## Rückgängig
+
+Strg+Z (am Mac ⌘Z) nimmt den letzten Schritt zurück. Mehr steht unter
+[Speichern, Rückgängig, Kopie](/docs/benutzen/lesart/speichern/#rückgängig).

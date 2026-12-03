@@ -1,0 +1,83 @@
+---
+title: Speichern, Rückgängig, Kopie
+description: Wie Lesart speichert, wie du Schritte zurücknimmst, wie du eine Kopie speicherst und was Lesart wohin schreibt.
+sidebar:
+  label: Speichern, Rückgängig, Kopie
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+## Speichern
+
+Lesart speichert von selbst, spätestens nach etwa zehn Sekunden. Oben in der Leiste steht
+neben dem Projektnamen der Stand:
+
+| Stand | Bedeutet |
+|---|---|
+| „Gespeichert“ | Alles ist in der Datei. |
+| „Gesichert“ | Alles ist gesichert und übersteht auch einen Absturz. In die Datei kommt es gleich. |
+| „Änderungen noch nicht geschrieben“ | Eine Korrektur ist noch nicht in der Datei. |
+| „speichert …“ | Lesart schreibt gerade. |
+| „Nicht gespeichert“ | Etwas ist schiefgegangen. Der Grund steht dabei. |
+
+Willst du sofort speichern, klicke oben rechts auf „Speichern“. Oder wähle im Menü Datei
+„Speichern“ (Strg+S, am Mac ⌘S).
+
+Schließt du das Fenster oder wählst im Menü Lesart „Lesart beenden“ (Strg+Q, am Mac ⌘Q),
+schreibt Lesart vorher, was noch fehlt.
+
+{/* <!-- Bild speichern-noch-nicht-geschrieben | Fenster: obere Leiste | Ausgang: eine Korrektur übernommen, noch nicht geschrieben | Handlung: keine | Ende: „Änderungen noch nicht geschrieben“ neben dem Projektnamen, rechts „Speichern“ --> */}
+
+![Obere Leiste: neben dem Projektnamen „Änderungen noch nicht geschrieben“, rechts „Speichern“.](../../../../assets/lesart/speichern-01-noch-nicht-geschrieben.png)
+
+## Rückgängig
+
+| Was | Windows | macOS |
+|---|---|---|
+| Letzten Schritt zurücknehmen | Strg+Z | ⌘Z |
+| Wiederherstellen | Strg+Umschalt+Z oder Strg+Y | ⇧⌘Z |
+
+Was Lesart zurücknimmt, hängt von der [Phase](/docs/benutzen/lesart/begriffe/#phase) ab:
+
+- **Korrigieren:** die letzte übernommene Korrektur.
+- **Deuten** und **Überblick:** den letzten Schritt an Sequenzen, Notizen, Lesarten und
+  Abschnitten.
+- **Codieren:** den letzten Schritt an Codes und Codierungen.
+
+Einen Schritt aus Deuten nimmt Codieren nie zurück, und umgekehrt. In einem Textfeld nimmt
+Strg+Z (am Mac ⌘Z) nur zurück, was du in diesem Feld getippt hast.
+
+Manche Schritte melden sich über der Werkbank oder über dem Codesystem, etwa „Sequenz
+gelöscht“. „rückgängig“ in der [Meldung](/docs/benutzen/lesart/begriffe/#meldung) nimmt
+genau diesen Schritt zurück.
+
+Die Schritte lassen sich zurücknehmen, solange das Projekt offen ist.
+
+{/* <!-- Bild speichern-sequenz-geloescht | Fenster: rechte Spalte in Deuten | Ausgang: Sequenz gelöscht | Handlung: keine | Ende: Meldung „Sequenz gelöscht (ab Z. …).“ mit „rückgängig“ --> */}
+
+![Rechte Spalte in Deuten: Meldung „Sequenz gelöscht (ab Z. 008).“ mit „rückgängig“.](../../../../assets/lesart/speichern-02-sequenz-geloescht.png)
+
+## Kopie speichern
+
+<Steps>
+
+1. Wähle im Menü Datei „Kopie speichern unter …“ (Strg+Umschalt+S, am Mac ⇧⌘S). Oder
+   klicke oben rechts auf „Kopie speichern unter …“.
+2. Wähle im Dialog des Systems Ort und Namen. Lesart schlägt
+   `<name>_enriched_kopie.json` neben dem Projektordner vor.
+3. Bestätige.
+
+</Steps>
+
+Die Kopie ist das Transkript mit allem, was darin gedeutet und codiert ist. Aufnahme und
+`lesart/` kommen nicht mit. Das Projekt schreibt weiter in seine eigene Datei.
+
+## Was Lesart wohin schreibt
+
+- **In den Projektordner:** das Transkript, wenn Lesart speichert, und alles Weitere in
+  `lesart/`.
+- **In den Einstellungsordner deines Benutzerkontos:** deinen Namen, die zuletzt geöffneten
+  Projekte und den Sitzungsserver. Kein Interviewtext.
+- **Ins Netz:** nur in einer Sitzung, und nur verschlüsselt an den Sitzungsserver.
+
+Beim Deinstallieren bleiben die Projektordner erhalten.

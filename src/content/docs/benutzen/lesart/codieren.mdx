@@ -1,0 +1,133 @@
+---
+title: Codieren
+description: Stellen des Transkripts einen Code geben, das Codesystem ordnen und alle Codierungen eines Codes lesen.
+sidebar:
+  label: Codieren
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+In **Codieren** gibst du Stellen des Transkripts einen
+[Code](/docs/benutzen/lesart/begriffe/#code), wie in MAXQDA, und findest sie wieder. Rechts
+steht das [Codesystem](/docs/benutzen/lesart/begriffe/#codesystem). Das Band unter dem
+Transkript heißt „Codierungen“. Es hat eine Reihe je Code. Die Codierungen eines Subcodes
+stehen in der Reihe seines Obercodes. Ein Klick auf eine Marke im Band wählt die Codierung. Codieren braucht keine Deutung.
+
+Wähle oben in der Leiste „Codieren“.
+
+{/* <!-- Bild codieren-band | Fenster: Band unter dem Transkript in Codieren | Ausgang: Codesystem mit „Beispielcode 1“ und „Beispielcode 2“, je zwei Codierungen | Handlung: keine | Ende: „▾ Codierungen“ mit einer Reihe je Code, darin die Marken der Codierungen in der Farbe des Codes --> */}
+
+## Einen Code vergeben
+
+<Steps>
+
+1. Markiere die Wörter.
+   - **Mit der Maus:** Ziehe über die Wörter. Für ein einzelnes Wort ziehe innerhalb des
+     Worts.
+   - **Mit der Tastatur:** Klicke ein Wort an. ← und → setzen den Cursor. Umschalt+← und
+     Umschalt+→ (am Mac ⇧← und ⇧→) markieren.
+
+   Rechts steht „Markiert“ mit den Zeilen und der Zahl der Wörter.
+2. Wähle den Code.
+   - Klicke einen Code im Codesystem an.
+   - Oder drücke ↵. Das Feld „Codieren mit …“ öffnet sich. Tippe den Namen, wähle mit ↑
+     und ↓ und drücke ↵. Gibt es den Code noch nicht, wähle „＋ „…“ als neuen Code
+     anlegen“.
+   - Oder drücke Alt+↵ (am Mac ⌥↵). Das gibt den zuletzt verwendeten Code noch einmal.
+
+</Steps>
+
+Esc hebt die Markierung auf.
+
+{/* <!-- Clip codieren-code-vergeben | Fenster: Arbeitsplatz in Codieren | Ausgang: Codesystem mit „Beispielcode 1“, nichts markiert | Handlung: über drei Wörter ziehen, ↵, „Beispielcode 2“ tippen, ↵ | Ende: Codierung im Transkript, rechts „Codierung“ mit „Beispielcode 2“, im Codesystem „Beispielcode 2“ mit 1 --> */}
+
+<video src="/docs/lesart/codieren-01-code-vergeben.mp4" poster="/docs/lesart/codieren-01-code-vergeben.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Über drei Wörter ziehen, ↵, „Beispielcode 2“ tippen, ↵. Die Wörter sind codiert, rechts stehen „Codierung“ mit „Beispielcode 2“ und im Codesystem „Beispielcode 2“ mit 1."></video>
+
+## Eine Codierung ändern
+
+<Steps>
+
+1. Klicke auf ein codiertes Wort. Rechts steht die
+   [Codierung](/docs/benutzen/lesart/begriffe/#codierung): ihr Code, ihre Zeilen und von
+   wem sie ist. Liegen dort mehrere Codierungen, wählt ein weiterer Klick auf ein Wort darin
+   die nächste.
+2. Ändere sie.
+   - Umschalt+← und Umschalt+→ (am Mac ⇧← und ⇧→) verschieben das Ende. Alt+Umschalt+← und
+     Alt+Umschalt+→ (am Mac ⌥⇧← und ⌥⇧→) verschieben den Anfang.
+   - „anderer Code …“ gibt ihr einen anderen Code.
+   - „entfernen“ oder die Rücktaste (am Mac ⌫) entfernt sie.
+
+</Steps>
+
+Du kannst nur deine eigenen Codierungen ändern.
+
+{/* <!-- Bild codieren-codierung | Fenster: rechte Spalte in Codieren | Ausgang: eine Codierung „Beispielcode 1“ angeklickt | Handlung: keine | Ende: „Codierung“ mit Code, Zeilen, „von dir“, „anderer Code …“, „entfernen“ und der Zeile „Ränder: …“ --> */}
+
+![Rechte Spalte in Codieren: das Codesystem, darunter „Codierung“ mit „Beispielcode 1“, Zeile, Wörtern, „von dir“, „anderer Code …“, „entfernen“ und der Zeile „Ränder: …“.](../../../../assets/lesart/codieren-02-codierung.png)
+
+Ändert eine Korrektur später die Wörter einer Codierung, ist sie markiert: „Wortlaut seit
+der Codierung geändert“. „Wortlaut bestätigen“ nimmt den neuen Wortlaut an.
+
+## Das Codesystem
+
+- **Code anlegen:** Klicke unter dem Codesystem auf „Code anlegen“. Trage den Namen ein
+  und drücke ↵.
+- **Definition:** Klicke einen Code an. Darunter steht „Code“ mit der Zahl seiner
+  Codierungen und dem Feld „Definition“. Schreibe dort, was der Code meint und wann du ihn
+  vergibst.
+- **Menü:** Klicke am gewählten Code auf „⋯“ oder klicke mit der rechten Maustaste auf
+  einen Code. Das Menü hat diese Einträge:
+  - „umbenennen“. Ein Doppelklick auf den Namen tut dasselbe.
+  - „Farbe“. Ein Subcode kann auch „wie der Obercode“ bekommen.
+  - „Subcode anlegen“, nur an einem Code ohne Obercode.
+  - „Zusammenführen mit …“: Wähle den Code, in dem dieser aufgeht. Lesart sagt vorher, wie
+    viele Codierungen mitgehen.
+  - „Code löschen“ löscht den Code sofort. Oben erscheint eine Meldung mit „rückgängig“.
+- **Ordnen:** Ziehe einen Code an eine andere Stelle. Ziehst du ihn auf die Mitte eines
+  anderen Codes, wird er dessen [Subcode](/docs/benutzen/lesart/begriffe/#subcode). Esc
+  während des Ziehens legt ihn zurück.
+
+Ein Subcode steht mit seinem Obercode: „Beispielcode 1 › Beispielcode 2“. Die Codierungen
+eines Codes schließen die seiner Subcodes ein.
+
+{/* <!-- Bild codieren-code-menue | Fenster: rechte Spalte in Codieren | Ausgang: Codesystem mit „Beispielcode 1“ und Subcode „Beispielcode 2“, Menü von „Beispielcode 1“ offen | Handlung: keine | Ende: Menü mit „umbenennen“, „Farbe“, „Subcode anlegen“, „Zusammenführen mit …“, „Code löschen“ --> */}
+
+![Codesystem mit „Beispielcode 1“ und dem Subcode „Beispielcode 2“; das Menü von „Beispielcode 1“ ist offen: „umbenennen“, „Farbe“, „Subcode anlegen“, „Zusammenführen mit …“, „Code löschen“.](../../../../assets/lesart/codieren-03-code-menue.png)
+
+{/* <!-- Clip codieren-subcode-ziehen | Fenster: Codesystem in Codieren | Ausgang: „Beispielcode 1“ und „Beispielcode 3“ nebeneinander, beide ohne Obercode | Handlung: „Beispielcode 3“ auf die Mitte von „Beispielcode 1“ ziehen und loslassen | Ende: „Beispielcode 3“ eingerückt unter „Beispielcode 1“ als Subcode --> */}
+
+## Codierungen eines Codes lesen
+
+<Steps>
+
+1. Klicke den Code im Codesystem an.
+2. Klicke auf „Codierungen von ‚…‘ lesen →“. Anstelle des Transkripts steht der
+   [Lesebogen](/docs/benutzen/lesart/begriffe/#lesebogen): jede Codierung mit den Zeilen um
+   sie herum.
+3. Gehe mit ↑ und ↓ von Codierung zu Codierung. Die Leertaste spielt die gewählte. „▶ alle
+   nacheinander“ spielt alle hintereinander.
+4. „im Transkript ↗“ springt zur Stelle im Transkript.
+5. Klicke auf „zurück zum Transkript“ oder drücke Esc.
+
+</Steps>
+
+{/* <!-- Bild codieren-lesebogen | Fenster: Lesebogen anstelle des Transkripts | Ausgang: „Beispielcode 1“ mit drei Codierungen, Lesebogen offen | Handlung: keine | Ende: Kopf „Beispielcode 1 · 3 Codierungen“ mit „zurück zum Transkript“ und „▶ alle nacheinander“, darunter die Codierungen --> */}
+
+![Lesebogen: Kopf „Beispielcode 1 · 3 Codierungen“ mit „zurück zum Transkript“ und „▶ alle nacheinander“, darunter jede Codierung mit den Zeilen um sie herum, ▶ und „im Transkript ↗“.](../../../../assets/lesart/codieren-04-lesebogen.png)
+
+{/* <!-- Clip codieren-lesebogen-gehen | Fenster: Lesebogen anstelle des Transkripts | Ausgang: „Beispielcode 1“ mit drei Codierungen, Lesebogen offen, die erste gewählt | Handlung: ↓, Leertaste, die Codierung zu Ende hören, ↓ | Ende: die dritte Codierung gewählt --> */}
+
+## Wessen Codierungen
+
+Haben mindestens zwei Personen codiert, steht über dem Transkript „alle“, „nur meine“ und
+die Namen der anderen. Deine Wahl gilt für Transkript, Band und Zahlen.
+
+{/* <!-- Bild codieren-wessen-codierungen | Fenster: Kopf des Transkripts in Codieren | Ausgang: Beispielprojekt, in dem du und „Beispielperson 1“ codiert haben | Handlung: keine | Ende: Auswahl „alle“, „nur meine“, „Beispielperson 1“ über dem Transkript --> */}
+
+![Kopf des Transkripts in Codieren mit der Auswahl „alle“, „nur meine“, „Beispielperson 1“.](../../../../assets/lesart/codieren-05-wessen-codierungen.png)
+
+## Rückgängig
+
+Strg+Z (am Mac ⌘Z) nimmt in Codieren den letzten Schritt an Codes und Codierungen
+zurück, nie einen aus Deuten. Mehr steht unter
+[Speichern, Rückgängig, Kopie](/docs/benutzen/lesart/speichern/#rückgängig).

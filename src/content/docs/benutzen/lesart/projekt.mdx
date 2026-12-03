@@ -1,0 +1,115 @@
+---
+title: Projekt öffnen und anlegen
+description: Was ein Projekt ist, wie du es öffnest, was Lesart dabei fragt und wie du aus losen Dateien ein Projekt anlegst.
+sidebar:
+  label: Projekt öffnen und anlegen
+---
+
+import { Aside, Steps } from '@astrojs/starlight/components';
+
+Ein [Projekt](/docs/benutzen/lesart/begriffe/#projekt) ist ein Ordner. Darin liegen:
+
+- `<name>_enriched.json`, das Transkript,
+- `<name>_enriched_playback.wav`, die Aufnahme,
+- `lesart/`, was Lesart selbst schreibt. Lesart legt diesen Ordner beim ersten Öffnen an.
+
+## Ein Projekt öffnen
+
+<Steps>
+
+1. Klicke auf der Startseite auf „Projekt öffnen …“. Du findest den Befehl auch im Menü
+   Datei unter „Projekt öffnen …“ (Strg+O, am Mac ⌘O). Ist schon ein Projekt offen, steht
+   „Projekt öffnen …“ auch oben rechts in der Leiste.
+
+   {/* <!-- Bild projekt-startseite | Fenster: Startseite von Lesart, kein Projekt offen | Ausgang: Startseite mit „Projekt öffnen …“, „Projekt anlegen …“, „Sitzung beitreten …“ und der Liste „Zuletzt geöffnet“ | Handlung: keine | Ende: wie Ausgang --> */}
+
+   ![Startseite von Lesart: „Projekt öffnen …“, „Projekt anlegen …“, „Sitzung beitreten …“, darunter „Zuletzt geöffnet“ mit dem Beispielprojekt.](../../../../assets/lesart/projekt-01-startseite.png)
+
+2. Wähle den Projektordner, nicht eine Datei darin.
+
+   {/* <!-- Clip projekt-projekt-oeffnen | Fenster: Startseite, dann Ordnerauswahl des Systems, dann Arbeitsplatz | Ausgang: Startseite | Handlung: „Projekt öffnen …“ klicken, den Ordner des Beispielprojekts wählen | Ende: Beispielprojekt offen --> */}
+
+   <video src="/docs/lesart/projekt-02-projekt-oeffnen.mp4" poster="/docs/lesart/projekt-02-projekt-oeffnen.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Auf der Startseite „Projekt öffnen …“ klicken und den Ordner wählen. Der Arbeitsplatz mit dem Beispielprojekt öffnet sich."></video>
+
+</Steps>
+
+Lesart merkt sich jedes geöffnete Projekt. Es steht danach auf der Startseite unter
+„Zuletzt geöffnet“. Ein Klick darauf öffnet es wieder.
+
+## Was Lesart beim Öffnen fragt
+
+Lesart fragt nur, was es noch nicht weiß.
+
+### „Wie heißt du?“
+
+Lesart fragt danach, solange es deinen Namen nicht kennt. Trage deinen Namen ein und
+klicke auf „Übernehmen“. Dein Name steht bei allem, was du schreibst. Du änderst ihn im
+Menü Lesart unter „Dein Name …“.
+
+### „Wer bist du?“
+
+Lesart fragt danach, wenn im Projekt schon andere geschrieben haben. Warst du schon
+dabei, etwa auf einem anderen Gerät oder vor einer Neuinstallation, wähle deinen Namen.
+Sonst wähle „jemand Neues“.
+
+{/* <!-- Bild projekt-wer-bist-du | Fenster: Seite „Wer bist du?“, eine Seite für sich | Ausgang: Beispielprojekt, in dem eine andere Person („Beispielperson 1“) geschrieben hat, wird geöffnet | Handlung: keine | Ende: Seite mit „Beispielperson 1“ und „jemand Neues“ --> */}
+
+![Seite „Wer bist du?“ mit den Knöpfen „Beispielperson 1“ und „jemand Neues“.](../../../../assets/lesart/projekt-03-wer-bist-du.png)
+
+### „Welche Interpretationsgruppe?“
+
+Lesart fragt danach, wenn das Projekt mehrere
+[Interpretationsgruppen](/docs/benutzen/lesart/begriffe/#interpretationsgruppe) hat. Jede
+Gruppe hat ihre eigenen Sequenzen und Deutungen. Wähle eine. Lesart merkt sich deine
+Wahl. Du wechselst die Gruppe im Menü Datei unter „Interpretationsgruppe wechseln …“.
+
+### „Aufnahme fehlt“
+
+Lesart meldet das, wenn keine Aufnahme im Ordner liegt. Klicke auf „Aufnahme wählen …“
+und wähle die Datei. Lesart kopiert sie in den Projektordner.
+
+Klickst du auf „Später“, wählst du die Aufnahme danach auf einem dieser Wege:
+
+- im Menü Datei unter „Audio wählen …“ (Strg+Umschalt+A, am Mac ⇧⌘A),
+- in der oberen Leiste mit „♪ Audio wählen …“.
+
+## Ein Projekt anlegen
+
+Hast du nur lose Dateien, macht „Projekt anlegen …“ daraus einen Projektordner. Du
+brauchst die `…_enriched.json` aus TranscriptEnrich und die Aufnahme. Lesart kopiert
+beide in einen neuen Ordner. Die Originale bleiben, wo sie sind.
+
+<Steps>
+
+1. Klicke auf „Projekt anlegen …“. Der Knopf steht auf der Startseite und oben rechts in
+   der Leiste. Im Menü Datei heißt der Befehl ebenso.
+2. Klicke bei **Angereicherte Datei** auf „Wählen …“ und wähle die `…_enriched.json`.
+   Lesart prüft die Datei und schreibt das Ergebnis darunter.
+3. Bei **Aufnahme** sucht Lesart die Aufnahme neben der Datei. Findet es keine, klicke
+   auf „Wählen …“. „Entfernen“ nimmt eine gewählte Aufnahme wieder heraus. Ohne Aufnahme
+   kannst du lesen und deuten, aber nicht hören. Die Aufnahme kann später dazukommen.
+4. Bei **Projektname** gibst du dem Projekt einen Namen. Lässt du das Feld leer, heißt
+   das Projekt wie die Datei.
+5. Klicke bei **Speicherort** auf „Wählen …“ und wähle den Ordner, in dem Lesart den
+   Projektordner anlegt. Unter „Neuer Projektordner“ steht der ganze Pfad.
+6. Klicke auf „Projekt anlegen“. Lesart legt den Ordner an und öffnet das Projekt.
+
+</Steps>
+
+Ist etwas gewählt, heißt der Knopf daneben „Ändern …“. Damit wählst du neu. Jede Zeile
+hat ein Zeichen: ✓ heißt erledigt, ! heißt, es gibt ein Problem. Den Grund schreibt
+Lesart darunter. Gibt es am Speicherort schon einen Ordner mit diesem Namen, wähle einen
+anderen Projektnamen.
+
+{/* <!-- Bild projekt-projekt-anlegen | Fenster: Seite „Projekt anlegen“ | Ausgang: Datei, Aufnahme und Speicherort gewählt, Projektname leer | Handlung: keine | Ende: alle Zeilen mit ✓, unter „Neuer Projektordner“ der Pfad, „Projekt anlegen“ aktiv --> */}
+
+![Seite „Projekt anlegen“: Angereicherte Datei, Aufnahme, Projektname und Speicherort mit Häkchen, daneben „Ändern …“; unten „Neuer Projektordner“ mit dem Pfad und „Projekt anlegen“.](../../../../assets/lesart/projekt-04-projekt-anlegen.png)
+
+## Im Projektordner
+
+<Aside type="caution">
+Benenne im Projektordner nichts um. Bearbeite das Transkript nicht in einem anderen
+Programm, solange Lesart es offen hat.
+</Aside>
+
+Ändert sich die Datei trotzdem, lädt Lesart sie neu und meldet es oben in der Leiste.
