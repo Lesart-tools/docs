@@ -1,5 +1,5 @@
 ---
-title: Lesart – Beispielprojekt
+title: Beispielprojekt
 description: Woher die Bilder und Clips dieser Anleitung kommen.
 sidebar:
   label: Beispielprojekt
