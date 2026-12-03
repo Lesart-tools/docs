@@ -10,7 +10,7 @@ import { Steps } from '@astrojs/starlight/components';
 ## Speichern
 
 Lesart speichert von selbst, spätestens nach etwa zehn Sekunden. Oben in der Leiste steht
-neben dem Projektnamen der Stand:
+neben dem Namen des [Projekts](/docs/benutzen/lesart/begriffe/#projekt) der Stand:
 
 | Stand | Bedeutet |
 |---|---|
@@ -39,19 +39,20 @@ schreibt Lesart vorher, was noch fehlt.
 
 Was Lesart zurücknimmt, hängt von der [Phase](/docs/benutzen/lesart/begriffe/#phase) ab:
 
-- **Korrigieren:** die letzte übernommene Korrektur.
-- **Deuten** und **Überblick:** den letzten Schritt an Sequenzen, Notizen, Lesarten und
-  Abschnitten.
-- **Codieren:** den letzten Schritt an Codes und Codierungen.
+- In Korrigieren nimmt Lesart die letzte übernommene Korrektur zurück.
+- In Deuten und Überblick nimmt Lesart den letzten Schritt an
+  [Sequenzen](/docs/benutzen/lesart/begriffe/#sequenz), Notizen, Lesarten und Abschnitten zurück.
+- In Codieren nimmt Lesart den letzten Schritt an Codes und
+  [Codierungen](/docs/benutzen/lesart/begriffe/#codierung) zurück.
 
 Einen Schritt aus Deuten nimmt Codieren nie zurück, und umgekehrt. In einem Textfeld nimmt
-Strg+Z (am Mac ⌘Z) nur zurück, was du in diesem Feld getippt hast.
+Strg+Z, am Mac ⌘Z, nur zurück, was du in diesem Feld getippt hast.
 
-Manche Schritte melden sich über der Werkbank oder über dem Codesystem, etwa „Sequenz
-gelöscht“. „rückgängig“ in der [Meldung](/docs/benutzen/lesart/begriffe/#meldung) nimmt
+Manche Schritte meldet Lesart über der [Werkbank](/docs/benutzen/lesart/begriffe/#werkbank) oder über dem
+[Codesystem](/docs/benutzen/lesart/begriffe/#codesystem), etwa „Sequenz gelöscht“. „rückgängig“ in der [Meldung](/docs/benutzen/lesart/begriffe/#meldung) nimmt
 genau diesen Schritt zurück.
 
-Die Schritte lassen sich zurücknehmen, solange das Projekt offen ist.
+Du kannst Schritte zurücknehmen, solange das Projekt offen ist.
 
 {/* <!-- Bild speichern-sequenz-geloescht | Fenster: rechte Spalte in Deuten | Ausgang: Sequenz gelöscht | Handlung: keine | Ende: Meldung „Sequenz gelöscht (ab Z. …).“ mit „rückgängig“ --> */}
 
@@ -74,10 +75,11 @@ Die Kopie ist das Transkript mit allem, was darin gedeutet und codiert ist. Aufn
 
 ## Was Lesart wohin schreibt
 
-- **In den Projektordner:** das Transkript, wenn Lesart speichert, und alles Weitere in
-  `lesart/`.
-- **In den Einstellungsordner deines Benutzerkontos:** deinen Namen, die zuletzt geöffneten
-  Projekte und den Sitzungsserver. Kein Interviewtext.
-- **Ins Netz:** nur in einer Sitzung, und nur verschlüsselt an den Sitzungsserver.
+- In den Projektordner schreibt Lesart das Transkript, wenn es speichert, und alles
+  Weitere in `lesart/`.
+- In den Einstellungsordner deines Benutzerkontos schreibt Lesart deinen Namen, die zuletzt
+  geöffneten Projekte und den Sitzungsserver. Dort steht kein Interviewtext.
+- Ins Netz schreibt Lesart nur in einer Sitzung, und nur verschlüsselt an den
+  Sitzungsserver.
 
 Beim Deinstallieren bleiben die Projektordner erhalten.

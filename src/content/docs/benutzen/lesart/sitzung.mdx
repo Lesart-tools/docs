@@ -10,10 +10,11 @@ import { Aside, Steps } from '@astrojs/starlight/components';
 In einer [Sitzung](/docs/benutzen/lesart/begriffe/#sitzung) deutet eine
 [Interpretationsgruppe](/docs/benutzen/lesart/begriffe/#interpretationsgruppe) gemeinsam.
 Jede Person arbeitet in Lesart auf ihrem eigenen Rechner. Was über das Netz geht, ist
-Ende-zu-Ende verschlüsselt. Der Sitzungsserver kann es nicht lesen.
+Ende-zu-Ende verschlüsselt. Der [Sitzungsserver](/docs/benutzen/lesart/begriffe/#sitzungsserver)
+kann es nicht lesen.
 
 <Aside type="caution" title="Nur Testmaterial">
-Solange der Datenschutz nicht geklärt ist, kommt kein vertrauliches Interview in eine
+Solange der Datenschutz nicht geklärt ist, bringst du kein vertrauliches Interview in eine
 Sitzung.
 </Aside>
 
@@ -40,22 +41,24 @@ Fehlt der Server, wenn du eine Sitzung startest, fragt Lesart von selbst danach.
 
 <Steps>
 
-1. Öffne das Projekt. Wähle im Menü Sitzung „Sitzung starten …“.
+1. Öffne das [Projekt](/docs/benutzen/lesart/begriffe/#projekt). Wähle im Menü Sitzung
+   „Sitzung starten …“.
 2. Sind die Zeilennummern noch nicht fest, fragt Lesart „Korrektur abschließen …“.
    Bestätige. Während der Sitzung korrigiert niemand. Siehe
    [Zeilennummern festlegen](/docs/benutzen/lesart/korrigieren/#zeilennummern-festlegen).
 3. Wähle unter „Interpretationsgruppe“ eine Gruppe. Oder wähle „Neue
    Interpretationsgruppe …“ und trage einen Namen ein.
-4. Wähle unter „Wo sitzt die Gruppe?“:
-   - „verteilt“: Alle hören über ihr eigenes Gerät.
-   - „im selben Raum“: Ein Gerät spielt für alle.
+4. Wähle unter „Wo sitzt die Gruppe?“ eine der beiden Möglichkeiten:
+   - Bei „verteilt“ hören alle über ihr eigenes Gerät.
+   - Bei „im selben Raum“ spielt ein Gerät für alle.
 5. Klicke auf „Sitzung starten“.
 6. Lesart zeigt den Einladungscode (`lesart:…`). Klicke auf „Kopieren“ und gib den Code nur
    auf einem vertraulichen Weg weiter. Wer ihn hat, kann teilnehmen und alles lesen, bis
    die Sitzung endet.
-7. Lesart lädt Transkript, Deutung und Aufnahme verschlüsselt hoch. Bleib online, bis dort
-   steht: „Alles Ende-zu-Ende verschlüsselt hochgeladen.“
-8. „Weiter deuten“ schließt die Seite.
+7. Lesart lädt Transkript, [Deutung](/docs/benutzen/lesart/begriffe/#deutung) und Aufnahme
+   verschlüsselt hoch. Bleib online, bis dort steht: „Alles Ende-zu-Ende verschlüsselt
+   hochgeladen.“
+8. Klicke auf „Weiter deuten“. Lesart schließt die Seite.
 
 </Steps>
 
@@ -73,19 +76,22 @@ Für das Beitreten brauchst du weder Adresse noch Token, nur den Einladungscode.
 
 <Steps>
 
-1. Klicke auf „Sitzung beitreten …“. Der Knopf steht auf der Startseite, der Befehl auch
-   im Menü Sitzung.
+1. Klicke auf „Sitzung beitreten …“. Der Knopf steht auf der Startseite. Im Menü Sitzung
+   steht derselbe Befehl.
 2. Füge den Einladungscode ein. Du kannst auch die ganze Nachricht einfügen, in der er kam.
    Klicke auf „Beitreten“.
 3. Kennt Lesart deinen Namen noch nicht, fragt es danach.
 4. Lesart fragt „Mit welchem Projekt beitreten?“. Wähle eine der Möglichkeiten:
-   - „Dieses Projekt verwenden“: Lesart hat das passende Projekt bei dir gefunden.
-   - „Aus der Sitzung holen“: Lesart lädt das Projekt in einen neuen Ordner. Den
+   - Mit „Dieses Projekt verwenden“ nimmst du das passende Projekt, das Lesart bei dir
+     gefunden hat.
+   - Mit „Aus der Sitzung holen“ lädt Lesart das Projekt in einen neuen Ordner. Den
      Speicherort wählst du beim ersten Mal. Dort legt Lesart auch alle weiteren Projekte
      aus Sitzungen an.
-   - „Dieses Projekt aktualisieren“: Das Transkript der Sitzung wurde seit eurer letzten
-     Sitzung korrigiert. Lesart übernimmt die Korrekturen. Deine Deutungen bleiben.
-   - „Anderes Projekt wählen …“: Das Projekt liegt bei dir in einem anderen Ordner.
+   - „Dieses Projekt aktualisieren“ bietet Lesart an, wenn jemand das Transkript seit
+     eurer letzten Sitzung korrigiert hat. Lesart übernimmt dann die Korrekturen. Deine
+     Deutungen bleiben.
+   - Mit „Anderes Projekt wählen …“ wählst du das Projekt, wenn es bei dir in einem anderen
+     Ordner liegt.
 
 </Steps>
 
@@ -100,21 +106,23 @@ Leiste steht, wie weit sie geladen ist.
 
 ## In der Sitzung
 
-- **Oben in der Leiste** steht „Sitzung „…“ · verbunden“. Ein Klick darauf öffnet die
-  Seite mit dem Einladungscode.
-- **„Gruppe · …“** daneben zeigt, wer da ist und wer die
-  [Moderation](/docs/benutzen/lesart/begriffe/#moderation) hat. „Moderation übernehmen“
-  übernimmt sie. Niemand wird gefragt.
-- **Moderation:** Wer sie hat, setzt mit „Gruppe hierher“ in der Werkbank die Sequenz, an
-  der die Gruppe ist. Alle anderen sehen „● Gruppe ist hier“ an dieser Sequenz, oder über
-  dem Transkript „Gruppe ist bei Sequenz Z. … → hin“. Niemandes Ansicht springt.
+Oben in der Leiste steht „Sitzung „…“ · verbunden“. Ein Klick darauf öffnet die Seite mit
+dem Einladungscode.
+
+Daneben zeigt „Gruppe · …“, wer da ist und wer die
+[Moderation](/docs/benutzen/lesart/begriffe/#moderation) hat. Mit „Moderation übernehmen“
+übernimmst du sie. Lesart fragt niemanden.
+
+Wer die Moderation hat, setzt mit „Gruppe hierher“ in der Werkbank die Sequenz, an der die
+Gruppe ist. Alle anderen sehen „● Gruppe ist hier“ an dieser Sequenz. Oder sie sehen über
+dem Transkript „Gruppe ist bei Sequenz Z. … → hin“. Niemandes Ansicht springt.
 
 ### Lesarten als Entwurf
 
 In einer Sitzung schreibst du eine Lesart zuerst als
-[Entwurf](/docs/benutzen/lesart/begriffe/#entwurf). Er ist nur bei dir zu sehen. Das Feld
-sagt „(erst nur bei dir)“. Unter „Deine Entwürfe“ macht „zeigen“ einen Entwurf zur Lesart
-für alle. „alle zeigen“ zeigt alle auf einmal. × verwirft einen Entwurf.
+[Entwurf](/docs/benutzen/lesart/begriffe/#entwurf). Nur du siehst ihn. Das Feld sagt
+„(erst nur bei dir)“. Unter „Deine Entwürfe“ macht „zeigen“ einen Entwurf zur Lesart für
+alle. „alle zeigen“ zeigt alle auf einmal. Mit × verwirfst du einen Entwurf.
 
 Auch zwischen den Sitzungen schreibst du an den Sequenzen deiner Gruppe Entwürfe. „zeigen“
 geht dann erst in der nächsten Sitzung der Gruppe.
@@ -123,15 +131,16 @@ geht dann erst in der nächsten Sitzung der Gruppe.
 
 ### Nebel in der Sitzung
 
-Über dem Transkript wählst du beim „Nebel“: „aus“, „eigener Lesestand“ oder „Lesestand der
-Gruppe“. Die Moderation hat dazu „für die Gruppe lesen“. Ist es angehakt, liest ↓ die
-nächste Zeile für alle, die dem Lesestand der Gruppe folgen.
+Über dem Transkript wählst du beim „Nebel“ zwischen „aus“, „eigener Lesestand“ und
+„Lesestand der Gruppe“. Die Moderation hat dazu „für die Gruppe lesen“. Ist es angehakt,
+liest ↓ die nächste Zeile für alle, die dem Lesestand der Gruppe folgen.
 
 ### Hören in der Sitzung
 
 In der Werkbank spielt „▶ für alle abspielen“ die Sequenz auf jedem Gerät. „❚❚ für alle
 anhalten“ hält sie an. Unter dem Player legt „mithören“ fest, ob es auf deinem Gerät
-mitspielt. Im selben Raum genügt ein Gerät mit Lautsprecher.
+mitspielt, siehe [Mithören](/docs/benutzen/lesart/begriffe/#mithören). Im selben Raum
+genügt ein Gerät mit Lautsprecher.
 
 {/* <!-- Bild sitzung-in-der-sitzung | Fenster: Arbeitsplatz in Deuten während einer Sitzung | Ausgang: Sitzung „Beispielgruppe 1“ verbunden, zwei Personen, Sequenz mit „● Gruppe ist hier“ | Handlung: keine | Ende: oben der Sitzungschip, „Gruppe · 2“, in der Werkbank „▶ für alle abspielen“, unter dem Player „mithören“ --> */}
 
@@ -140,11 +149,11 @@ mitspielt. Im selben Raum genügt ein Gerät mit Lautsprecher.
 ## Verlassen und beenden
 
 Wähle im Menü Sitzung „Einladungscode, verlassen, beenden …“, oder klicke oben in der
-Leiste auf die Sitzung. Dann:
+Leiste auf die Sitzung. Dann hast du zwei Möglichkeiten:
 
-- **„Sitzung verlassen“:** Nur du gehst. Mit dem Einladungscode kommst du zurück, bis die
+- Mit „Sitzung verlassen“ gehst nur du. Mit dem Einladungscode kommst du zurück, bis die
   Sitzung endet.
-- **„Sitzung beenden …“:** Die Sitzung endet für alle. Lesart fragt „Sitzung für alle
+- Mit „Sitzung beenden …“ endet die Sitzung für alle. Lesart fragt „Sitzung für alle
   beenden?“. Klicke auf „Für alle beenden“. Lesart speichert bei allen. Der Einladungscode
   öffnet danach nichts mehr, und der Server löscht die Sitzung.
 

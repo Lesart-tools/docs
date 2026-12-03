@@ -7,11 +7,12 @@ sidebar:
 
 import { Aside, Steps } from '@astrojs/starlight/components';
 
-Ein [Projekt](/docs/benutzen/lesart/begriffe/#projekt) ist ein Ordner. Darin liegen:
+Ein [Projekt](/docs/benutzen/lesart/begriffe/#projekt) ist ein Ordner. Darin liegen drei Dinge:
 
-- `<name>_enriched.json`, das Transkript,
-- `<name>_enriched_playback.wav`, die Aufnahme,
-- `lesart/`, was Lesart selbst schreibt. Lesart legt diesen Ordner beim ersten Öffnen an.
+- `<name>_enriched.json` ist das Transkript.
+- `<name>_enriched_playback.wav` ist die Aufnahme.
+- In `lesart/` schreibt Lesart seine eigenen Dateien. Lesart legt diesen Ordner beim
+  ersten Öffnen an.
 
 ## Ein Projekt öffnen
 
@@ -59,8 +60,8 @@ Sonst wähle „jemand Neues“.
 ### „Welche Interpretationsgruppe?“
 
 Lesart fragt danach, wenn das Projekt mehrere
-[Interpretationsgruppen](/docs/benutzen/lesart/begriffe/#interpretationsgruppe) hat. Jede
-Gruppe hat ihre eigenen Sequenzen und Deutungen. Wähle eine. Lesart merkt sich deine
+[Interpretationsgruppen](/docs/benutzen/lesart/begriffe/#interpretationsgruppe) hat. Jede Gruppe hat ihre eigenen
+[Sequenzen](/docs/benutzen/lesart/begriffe/#sequenz) und [Deutungen](/docs/benutzen/lesart/begriffe/#deutung). Wähle eine. Lesart merkt sich deine
 Wahl. Du wechselst die Gruppe im Menü Datei unter „Interpretationsgruppe wechseln …“.
 
 ### „Aufnahme fehlt“
@@ -68,10 +69,9 @@ Wahl. Du wechselst die Gruppe im Menü Datei unter „Interpretationsgruppe wech
 Lesart meldet das, wenn keine Aufnahme im Ordner liegt. Klicke auf „Aufnahme wählen …“
 und wähle die Datei. Lesart kopiert sie in den Projektordner.
 
-Klickst du auf „Später“, wählst du die Aufnahme danach auf einem dieser Wege:
-
-- im Menü Datei unter „Audio wählen …“ (Strg+Umschalt+A, am Mac ⇧⌘A),
-- in der oberen Leiste mit „♪ Audio wählen …“.
+Klickst du auf „Später“, wählst du die Aufnahme danach im Menü Datei unter „Audio wählen
+…“ (Strg+Umschalt+A, am Mac ⇧⌘A). Oder du klickst in der oberen Leiste auf „♪ Audio
+wählen …“.
 
 ## Ein Projekt anlegen
 
@@ -97,8 +97,8 @@ beide in einen neuen Ordner. Die Originale bleiben, wo sie sind.
 </Steps>
 
 Ist etwas gewählt, heißt der Knopf daneben „Ändern …“. Damit wählst du neu. Jede Zeile
-hat ein Zeichen: ✓ heißt erledigt, ! heißt, es gibt ein Problem. Den Grund schreibt
-Lesart darunter. Gibt es am Speicherort schon einen Ordner mit diesem Namen, wähle einen
+hat ein Zeichen. ✓ heißt, die Zeile ist erledigt. ! heißt, es gibt ein Problem. Den Grund
+schreibt Lesart darunter. Gibt es am Speicherort schon einen Ordner mit diesem Namen, wähle einen
 anderen Projektnamen.
 
 {/* <!-- Bild projekt-projekt-anlegen | Fenster: Seite „Projekt anlegen“ | Ausgang: Datei, Aufnahme und Speicherort gewählt, Projektname leer | Handlung: keine | Ende: alle Zeilen mit ✓, unter „Neuer Projektordner“ der Pfad, „Projekt anlegen“ aktiv --> */}
