@@ -21,4 +21,18 @@ sie aus der gleichnamigen Umgebungsvariable, ohne sie wird nicht geprüft.
 
 ## Lizenz
 
-Die Texte stehen unter [CC BY 4.0](LICENSE).
+Texte, Bilder und Clips stehen unter [CC BY 4.0](LICENSE). Bilder und Clips zeigen ein
+Beispielprojekt nach einer Folge des Resonator-Podcasts (Holger Klein/Helmholtz-Gemeinschaft,
+CC BY 4.0); die Namensnennung steht auf der Seite „Beispielprojekt“.
+
+## Bilder und Clips
+
+Sie entstehen in Lesarts Rundgängen für die Anleitung und werden von dort kopiert:
+
+```bash
+node scripts/bilder.mjs <Ordner mit spots.json>
+```
+
+Bilder nach `src/assets/lesart/`, Clips mit Standbild nach `public/lesart/` (braucht
+ffmpeg). Jedes steht unter dem Kommentar `<!-- Bild | … -->` oder `<!-- Clip | … -->`, den
+es zeigt.

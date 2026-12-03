@@ -40,6 +40,8 @@ In Korrigieren, Codieren und Überblick bewegt das Wählen einer Zeile den Leses
 
 <!-- Clip | Fenster: Transkript in Deuten | Ausgang: „Nebel“ an, „gelesen bis Z. 012“ | Handlung: dreimal ↓ | Ende: drei Zeilen mehr sichtbar, über dem Transkript „gelesen bis Z. 015“ mit ↺ daneben -->
 
+<video src="/docs/lesart/deuten-01-nebel-weiterlesen.mp4" poster="/docs/lesart/deuten-01-nebel-weiterlesen.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Nebel an, dreimal ↓. Drei Zeilen mehr sind sichtbar, über dem Transkript steht „gelesen bis Z. 015“."></video>
+
 ## Eine Sequenz markieren
 
 1. Im Transkript über die Wörter ziehen. Für ein einzelnes Wort: innerhalb des Worts
@@ -52,6 +54,8 @@ In Korrigieren, Codieren und Überblick bewegt das Wählen einer Zeile den Leses
 4. Nicht behalten: „Verwerfen“. Oder Esc, solange im Feld nichts steht.
 
 <!-- Clip | Fenster: Arbeitsplatz in Deuten | Ausgang: keine Sequenz in der Hand | Handlung: über eine Zeile ziehen, „Beispiel-Lesart 1“ ins Lesartenfeld tippen, ↵ | Ende: Werkbank zeigt „Sequenz 1“ mit Lesart A -->
+
+<video src="/docs/lesart/deuten-02-sequenz-markieren.mp4" poster="/docs/lesart/deuten-02-sequenz-markieren.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Über eine Zeile ziehen, „Beispiel-Lesart 1“ ins Lesartenfeld tippen, ↵. Die Werkbank zeigt „Sequenz 1“ mit Lesart A."></video>
 
 In der Werkbank:
 
@@ -68,6 +72,8 @@ In der Werkbank:
   ihre Autor:innen zurück. Zusammenführen geht trotzdem.
 
 <!-- Bild | Fenster: Werkbank | Ausgang: „Sequenz 1“ mit Lesart A, Notiz und einem Abschnitt | Handlung: keine | Ende: wie Ausgang -->
+
+![Werkbank mit „Sequenz 1“: ihr Text mit ▶, „von vorn“ und „Wiederholen“; Lesart A „Beispiel-Lesart 1“ mit „offen“, „trägt“, „fällt weg“; die Notiz „Beispielnotiz 1“; der Abschnitt „Beispielabschnitt 1“ mit einem Eintrag.](../../../../assets/lesart/deuten-03-werkbank.png)
 
 ## Notiz
 
@@ -89,6 +95,8 @@ Zurückziehen geht nur bei eigenen Lesarten, solange sie „offen“ sind.
 
 <!-- Bild | Fenster: Lesarten in der Werkbank | Ausgang: Lesart A „fällt weg“ geklickt | Handlung: keine | Ende: Abfrage „A fällt weg, weil …“ mit Stelle, „setzen“, „ohne Begründung“ -->
 
+![Lesart A nach Klick auf „fällt weg“: Abfrage „A fällt weg, weil …“ mit einer Stelle, „setzen“, „ohne Begründung“ und „abbrechen“.](../../../../assets/lesart/deuten-04-lesart-faellt-weg.png)
+
 ## Abschnitte
 
 Ein **Abschnitt** ist ein Teil der Deutung, den du selbst benennst, etwa „Was fehlt“.
@@ -102,6 +110,8 @@ Darunter stehen Einträge, ohne Status.
 
 <!-- Clip | Fenster: Werkbank in Deuten | Ausgang: „Sequenz 1“ ohne Abschnitte | Handlung: „+ Abschnitt“, „Beispielabschnitt 1“ tippen, ↵, „Beispieleintrag 1“ tippen, ↵ | Ende: Abschnitt „Beispielabschnitt 1“ mit einem Eintrag, daneben ✎ und × -->
 
+<video src="/docs/lesart/deuten-05-abschnitt.mp4" poster="/docs/lesart/deuten-05-abschnitt.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: „+ Abschnitt“, „Beispielabschnitt 1“ tippen, ↵, „Beispieleintrag 1“ tippen, ↵. Der Abschnitt steht mit einem Eintrag in der Werkbank."></video>
+
 „⋯“ an einem Eintrag, dann „→ Lesart“, macht ihn zur Lesart. Umgekehrt geht es über „→ als Eintrag unter
 …“ an der Lesart.
 
@@ -109,7 +119,7 @@ Darunter stehen Einträge, ohne Status.
 
 Unter der Werkbank öffnet „Apparat zu Zeile …“ die Daten der gewählten Zeile. Unter
 „Sequenzen“ steht jede Sequenz auf dieser Zeile: „Sequenz 1“ usw. wie in der Werkbank,
-ihre Zeile, Anfang und Ende in Sekunden, darunter ihre ersten Wörter:
+ihre Zeile, Anfang und Ende in Sekunden, darunter ihre ersten Wörter und ihre Notiz:
 
 - **Spanne ändern:** neue Wörter im Transkript markieren, dann im Apparat „Grenzen
   übernehmen“.
@@ -122,5 +132,9 @@ ihre Zeile, Anfang und Ende in Sekunden, darunter ihre ersten Wörter:
 
 <!-- Bild | Fenster: rechte Spalte in Deuten, „Apparat zu Zeile …“ aufgeklappt | Ausgang: zwei Sequenzen auf der gewählten Zeile, jede mit „Sequenz n“, Zeile und ersten Wörtern, beide „zusammenführen“ angehakt | Handlung: keine | Ende: „2 Sequenzen zusammenführen“ unter den Sequenzen -->
 
+![Apparat, Teil „Sequenzen“: „Sequenz 1“ und „Sequenz 2“ auf derselben Zeile, je mit Zeiten, ersten Wörtern, Notiz, „Grenzen übernehmen“, „Hier teilen“, „Löschen“ und angehaktem „zusammenführen“; darunter „2 Sequenzen zusammenführen“.](../../../../assets/lesart/deuten-06-apparat-zusammenfuehren.png)
+
 Strg+Z (am Mac ⌘Z) nimmt den letzten Schritt zurück. Mehr:
 [Speichern und rückgängig machen](/docs/benutzen/lesart/speichern/).
+
+Bilder und Clips: Lesart am Mac, ⌘ steht für Strg, ⌥ für Alt, ⇧ für Umschalt. Sie zeigen das [Beispielprojekt](/docs/benutzen/lesart/beispielprojekt/) nach einer Folge des Resonator-Podcasts, CC BY 4.0.

@@ -30,6 +30,8 @@ export default defineConfig({
 								'benutzen/lesart/codieren',
 								'benutzen/lesart/sitzung',
 								'benutzen/lesart/speichern',
+								// Where the pictures and clips come from, and their licence.
+								'benutzen/lesart/beispielprojekt',
 							],
 						},
 					],
@@ -37,6 +39,8 @@ export default defineConfig({
 				// Reserved, added with their first page: „Sitzungsserver betreiben“
 				// (betreiben/) and „Entwickeln“ (entwickeln/).
 			],
+			// Frames the pictures and clips, so a white crop stands apart from the page.
+			customCss: ['./src/styles/bilder.css'],
 			components: {
 				Footer: './src/components/Footer.astro',
 			},

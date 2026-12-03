@@ -24,6 +24,8 @@ Fehlt der Server beim Starten, fragt Lesart von selbst danach.
 
 <!-- Bild | Fenster: Seite „Sitzungsserver“ | Ausgang: Lesart → „Sitzungsserver …“ | Handlung: Adresse „sitzung.example.de“ eintragen, Token-Feld verdeckt ausgefüllt | Ende: beide Felder ausgefüllt, „Übernehmen“ aktiv. Nie die echte Adresse. -->
 
+![Seite „Sitzungsserver“: „Adresse“ mit sitzung.example.de, „Server-Token“ verdeckt ausgefüllt, „Übernehmen“.](../../../../assets/lesart/sitzung-01-sitzungsserver.png)
+
 ## Starten
 
 1. Das Projekt öffnen. Sitzung → „Sitzung starten …“.
@@ -45,7 +47,11 @@ Fehlt der Server beim Starten, fragt Lesart von selbst danach.
 
 <!-- Bild | Fenster: Seite „Sitzung starten“ | Ausgang: Beispielprojekt offen, Zeilennummern fest | Handlung: „Neue Interpretationsgruppe …“ wählen, „Beispielgruppe 1“ eintragen, „verteilt“ | Ende: ausgefüllte Seite, „Sitzung starten“ aktiv -->
 
+![Seite „Sitzung starten“: „Neue Interpretationsgruppe …“ mit „Beispielgruppe 1“, unter „Wo sitzt die Gruppe?“ „verteilt“ gewählt, „Sitzung starten“.](../../../../assets/lesart/sitzung-02-sitzung-starten.png)
+
 <!-- Bild | Fenster: Seite „Sitzung der Gruppe „Beispielgruppe 1““ | Ausgang: Sitzung gestartet, Hochladen fertig | Handlung: keine | Ende: Einladungscode unkenntlich, „Kopieren“, „Alles Ende-zu-Ende verschlüsselt hochgeladen.“, „Sitzung beenden …“, „Sitzung verlassen“, „Weiter deuten“ -->
+
+![Seite „Sitzung der Gruppe „Beispielgruppe 1““: Einladungscode unkenntlich, „Kopieren“, „Alles Ende-zu-Ende verschlüsselt hochgeladen. …“, „Sitzung beenden …“, „Sitzung verlassen“, „Weiter deuten“.](../../../../assets/lesart/sitzung-03-einladungscode.png)
 
 ## Beitreten
 
@@ -66,6 +72,8 @@ Kommt die Aufnahme aus der Sitzung, spielt Lesart erst, wenn sie ganz da ist. Ob
 steht, wie weit sie geladen ist.
 
 <!-- Bild | Fenster: Seite „Mit welchem Projekt beitreten?“ | Ausgang: Einladungscode eingefügt, kein Projekt bei der beitretenden Person | Handlung: keine | Ende: Seite mit „Aus der Sitzung holen“ und „Anderes Projekt wählen …“ -->
+
+![Seite „Mit welchem Projekt beitreten?“ mit „Aus der Sitzung holen“ und „Anderes Projekt wählen …“.](../../../../assets/lesart/sitzung-04-mit-welchem-projekt.png)
 
 ## In der Sitzung
 
@@ -88,6 +96,8 @@ steht, wie weit sie geladen ist.
 
 <!-- Bild | Fenster: Arbeitsplatz in Deuten während einer Sitzung | Ausgang: Sitzung „Beispielgruppe 1“ verbunden, zwei Personen, Sequenz mit „● Gruppe ist hier“ | Handlung: keine | Ende: oben der Sitzungschip, „Gruppe · 2“, in der Werkbank „▶ für alle abspielen“, unter dem Player „mithören“ -->
 
+![Arbeitsplatz in Deuten während einer Sitzung: oben „Gruppe · 2“ und „Sitzung „Beispielgruppe 1“ · verbunden“; in der Werkbank „Sequenz 1“ mit „● Gruppe ist hier“ und „▶ für alle abspielen“; unter dem Player „mithören“.](../../../../assets/lesart/sitzung-05-in-der-sitzung.png)
+
 ## Verlassen und beenden
 
 Sitzung → „Einladungscode, verlassen, beenden …“, oder oben auf die Sitzung klicken:
@@ -106,4 +116,8 @@ geschrieben hast, geht mit.
 
 <!-- Bild | Fenster: obere Leiste | Ausgang: Beispielprojekt nach „Sitzung verlassen“ wieder geöffnet, Sitzung „Beispielgruppe 1“ läuft | Handlung: keine | Ende: „Sitzung „Beispielgruppe 1“ läuft noch – wieder beitreten“ neben dem Speicherstand -->
 
+![Obere Leiste: neben dem Speicherstand „Sitzung „Beispielgruppe 1“ läuft noch – wieder beitreten“.](../../../../assets/lesart/sitzung-06-wieder-beitreten.png)
+
 Oder mit dem Einladungscode: „Sitzung beitreten …“ wie oben.
+
+Bilder und Clips: Lesart am Mac, ⌘ steht für Strg, ⌥ für Alt, ⇧ für Umschalt. Sie zeigen das [Beispielprojekt](/docs/benutzen/lesart/beispielprojekt/) nach einer Folge des Resonator-Podcasts, CC BY 4.0.

@@ -19,6 +19,8 @@ die Taste ?) zeigt alle Handgriffe.
 
 <!-- Bild | Fenster: Arbeitsplatz in Korrigieren | Ausgang: Beispielprojekt offen, Phase Korrigieren, „Wie korrigieren“ zu | Handlung: keine | Ende: Tastenzeile über dem Transkript, rechts der Korrekturgang -->
 
+![Arbeitsplatz in Korrigieren: links das Transkript, darüber die Tastenzeile und „Wie korrigieren“; rechts der Player und der Korrekturgang mit „Nächste unsichere Stelle“ und „Korrektur abschließen“.](../../../../assets/lesart/korrigieren-01-arbeitsplatz.png)
+
 ## Hören
 
 Diese Tasten wirken auch beim Tippen im Korrekturfeld, außer der Leertaste.
@@ -42,6 +44,8 @@ denen noScribe eine zweite Stimme vermutet (`//`).
 
 <!-- Bild | Fenster: Transkript in Korrigieren | Ausgang: Beispielprojekt mit farbig markierten unsicheren Wörtern, Wiedergabe angehalten | Handlung: einmal Strg+G | Ende: blauer Rahmen auf dem nächsten unsicheren Wort, über dem Transkript „… unsichere Stellen ↓“ -->
 
+![Transkript in Korrigieren: blauer Rahmen um ein unsicheres, farbiges Wort; darüber „63 unsichere Stellen ↓“.](../../../../assets/lesart/korrigieren-02-unsichere-stelle.png)
+
 ## Wörter korrigieren
 
 1. Wörter auswählen:
@@ -61,18 +65,23 @@ Mit „Mitlaufen“ (über dem Transkript) spielt Lesart nach ↵ am nächsten W
 
 <!-- Clip | Fenster: Transkript in Korrigieren, eine Zeile mit einem falsch erkannten Wort | Ausgang: Wiedergabe läuft | Handlung: Leertaste hält an, Umschalt+→ wählt zwei Wörter, ↵ öffnet das Feld, Wort richtig tippen, ↵ | Ende: korrigiertes Wort in der Zeile, oben „Änderungen noch nicht geschrieben“ -->
 
+<video src="/docs/lesart/korrigieren-03-woerter-korrigieren.mp4" poster="/docs/lesart/korrigieren-03-woerter-korrigieren.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Wiedergabe anhalten, Wörter auswählen, im Feld richtig tippen, mit ↵ übernehmen. Oben steht danach „Änderungen noch nicht geschrieben“."></video>
+
 ## Sprecher:in ändern
 
 1. Die Wörter auswählen, wie oben.
-2. Im Feld unter „Sprecher“ die Sprecher:in anklicken. Mit der Tastatur: Strg+Alt+1 bis
-   Strg+Alt+9 für die Sprecher:in an dieser Stelle der Liste, solange der Cursor nicht im
-   Textfeld steht; dort tippen die Tasten ein Zeichen. Am Mac ⌥⌘1 bis ⌥⌘9, auch im Textfeld.
-3. Jemand, den die Spracherkennung nie erkannt hat: im Feld „neue Sprecher:in …“, Namen
-   eintragen.
+2. Im Feld rechts unten bei „Sprecher“ die Liste öffnen und die Sprecher:in wählen. Jeder
+   Eintrag nennt seine Taste („S00 Strg+Alt+1“): Strg+Alt+1 bis Strg+Alt+9, solange der
+   Cursor nicht im Textfeld steht; dort tippen die Tasten ein Zeichen. Am Mac ⌥⌘1 bis
+   ⌥⌘9, auch im Textfeld.
+3. Jemand, den die Spracherkennung nie erkannt hat: in derselben Liste „neue Sprecher:in
+   …“, Namen eintragen, ↵.
 
 Steht im Feld noch Text, der nicht übernommen ist, geht das nicht. Erst ↵, dann zuordnen.
 
-<!-- Bild | Fenster: Korrekturfeld unter einer Zeile | Ausgang: Wörter ausgewählt, Feld offen | Handlung: keine | Ende: Feld mit „schließen Esc“ oben rechts, der Tastenzeile „↵ übernehmen“, „Esc schließen“ und der Sprecherliste unter „Sprecher“ mit ihren Tasten -->
+<!-- Bild | Fenster: Korrekturfeld unter einer Zeile | Ausgang: Wörter ausgewählt, Feld offen | Handlung: keine | Ende: Feld mit „schließen Esc“ oben rechts, der Tastenzeile „↵ übernehmen“, „Esc schließen“ und rechts unten „Sprecher“ mit der Auswahlliste („S00 ⌥⌘1“) -->
+
+![Korrekturfeld unter einer Zeile: der ausgewählte Text im Feld, oben rechts „schließen Esc“, darunter „↵ übernehmen“ und „Esc schließen“, rechts unten „Sprecher“ mit der Auswahlliste „S00 ⌥⌘1“.](../../../../assets/lesart/korrigieren-04-korrekturfeld.png)
 
 ## Fehlende Rede
 
@@ -81,7 +90,7 @@ Steht im Feld noch Text, der nicht übernommen ist, geht das nicht. Erst ↵, da
 1. Die Pausenzeile mit ↑ ↓ ansteuern und ↵ drücken, oder „+ Hier wurde gesprochen“
    klicken.
 2. Unter „In der Pause gesprochen“ den Text tippen und die Sprecher:in wählen.
-3. „einfügen“ klicken oder ↵.
+3. „einfügen“ klicken oder ↵. Das Gesprochene steht dann in der Pausenzeile selbst.
 
 Wer vorher bis zur Stelle hört und dort anhält, legt fest, wo in der Pause es steht.
 Sonst steht es in der Mitte.
@@ -90,7 +99,9 @@ Sonst steht es in der Mitte.
 richtigen Stelle tippen, ↵. Es gehört zunächst der Stimme ringsum. Sprach jemand anderes:
 nur dieses Wort auswählen und die Sprecher:in ändern.
 
-<!-- Clip | Fenster: Transkript in Korrigieren, eine Pausenzeile | Ausgang: Pausenzeile gewählt | Handlung: ↵, „mhm“ tippen, Sprecher:in wählen, „einfügen“ | Ende: neue Zeile mit dem Wort in der Pause -->
+<!-- Clip | Fenster: Transkript in Korrigieren, eine Pausenzeile | Ausgang: Pausenzeile gewählt | Handlung: ↵, „mhm“ tippen, Sprecher:in wählen, „einfügen“ | Ende: „mhm“ mit der Sprecher:in in der Pausenzeile selbst, keine neue Zeile -->
+
+<video src="/docs/lesart/korrigieren-05-pause-einfuegen.mp4" poster="/docs/lesart/korrigieren-05-pause-einfuegen.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Pausenzeile wählen, ↵, unter „In der Pause gesprochen“ „mhm“ tippen, Sprecher:in wählen, „einfügen“. Das Wort steht danach in der Pausenzeile."></video>
 
 ## Korrekturhinweise
 
@@ -104,6 +115,8 @@ Deuten, erledigt beim Korrigieren.
   richtig da: „verworfen“.
 
 <!-- Bild | Fenster: rechte Spalte in Korrigieren | Ausgang: ein offener Hinweis „Beispielhinweis 1“ | Handlung: keine | Ende: Liste „Korrekturhinweise (1)“ mit „erledigt“ und „verworfen“ -->
+
+![Rechte Spalte in Korrigieren: „Korrekturhinweise (1)“ mit „Beispielhinweis 1“ und seiner Zeile, darunter „erledigt“ und „verworfen“.](../../../../assets/lesart/korrigieren-06-korrekturhinweise.png)
 
 ## Zeilennummern festlegen
 
@@ -122,5 +135,9 @@ Sitzung startet nur mit festen Zeilennummern.
 
 <!-- Bild | Fenster: rechte Spalte in Korrigieren | Ausgang: „Korrektur abschließen“ geklickt | Handlung: keine | Ende: „Zeilennummern fest.“ und „Zeilennummern freigeben …“ -->
 
+![Rechte Spalte in Korrigieren: „Zeilennummern fest.“ und der Knopf „Zeilennummern freigeben …“.](../../../../assets/lesart/korrigieren-07-zeilennummern-fest.png)
+
 Strg+Z (am Mac ⌘Z) außerhalb des Felds nimmt die letzte Korrektur zurück. Mehr:
 [Speichern und rückgängig machen](/docs/benutzen/lesart/speichern/).
+
+Bilder und Clips: Lesart am Mac, ⌘ steht für Strg, ⌥ für Alt, ⇧ für Umschalt. Sie zeigen das [Beispielprojekt](/docs/benutzen/lesart/beispielprojekt/) nach einer Folge des Resonator-Podcasts, CC BY 4.0.
