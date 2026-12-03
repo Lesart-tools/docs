@@ -21,9 +21,9 @@ sie aus der gleichnamigen Umgebungsvariable, ohne sie wird nicht geprüft.
 
 ## Lizenz
 
-Texte, Bilder und Clips stehen unter [CC BY 4.0](LICENSE). Bilder und Clips zeigen ein
-Beispielprojekt nach einer Folge des Resonator-Podcasts (Holger Klein/Helmholtz-Gemeinschaft,
-CC BY 4.0); die Namensnennung steht auf der Seite „Beispielprojekt“.
+Texte, Bilder und Clips stehen unter [CC BY 4.0](LICENSE). Die Bilder und Clips zeigen ein
+Beispielprojekt nach RES086 des Resonator-Podcasts (Holger Klein/Helmholtz-Gemeinschaft,
+CC BY 4.0), siehe [Beispielprojekt](https://lesart-tools.github.io/docs/benutzen/lesart/beispielprojekt/).
 
 ## Bilder und Clips
 

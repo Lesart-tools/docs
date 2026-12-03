@@ -41,12 +41,30 @@ export function leftOver(dir, names, extensions) {
 /** Narrowed to MAX_WIDTH if wider; otherwise recompressed losslessly, or copied if that is not smaller. */
 async function copyPicture(from, to) {
 	const original = readFileSync(from);
-	const png = await sharp(original)
-		.resize({ width: MAX_WIDTH, withoutEnlargement: true })
-		.png({ compressionLevel: 9, adaptiveFiltering: true })
-		.toBuffer({ resolveWithObject: true });
-	const narrowed = png.info.width < (await sharp(original).metadata()).width;
-	writeFileSync(to, narrowed || png.data.length < original.length ? png.data : original);
+	const image = sharp(original);
+	const narrowed = (await image.metadata()).width > MAX_WIDTH;
+	if (narrowed) image.resize({ width: MAX_WIDTH });
+	const png = await image.png({ compressionLevel: 9, adaptiveFiltering: true }).toBuffer();
+	writeFileSync(to, narrowed || png.length < original.length ? png : original);
+}
+
+/** Why the copy cannot start, as one line, or null: ffmpeg, spots.json and every file it names. */
+function whyNot(dir) {
+	try {
+		execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' });
+	} catch {
+		return 'ffmpeg fehlt: es macht die Standbilder der Clips.';
+	}
+	const list = join(dir, 'spots.json');
+	if (!existsSync(list)) return `Keine spots.json in ${dir}.`;
+	let spots;
+	try {
+		spots = spotsOf(JSON.parse(readFileSync(list, 'utf8')));
+	} catch (error) {
+		return `spots.json nicht lesbar: ${error.message}`;
+	}
+	const missing = spots.filter(({ file }) => !existsSync(join(dir, file))).map(({ file }) => file);
+	return missing.length > 0 ? `In ${dir} fehlen: ${missing.join(', ')}` : null;
 }
 
 async function copyClip(from, to) {
@@ -62,6 +80,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 		process.exit(1);
 	}
 	const dir = resolve(source);
+	const problem = whyNot(dir);
+	if (problem) {
+		console.error(problem);
+		process.exit(1);
+	}
 	const spots = spotsOf(JSON.parse(readFileSync(join(dir, 'spots.json'), 'utf8')));
 	mkdirSync(PICTURES, { recursive: true });
 	mkdirSync(CLIPS, { recursive: true });
