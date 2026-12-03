@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { namesOf, shows, spotsOf, spotsOnPages } from './bilder.mjs';
+import { namesOf, shows, spotsOf, spotsOnPages, unlisted } from './bilder.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
 
@@ -24,6 +24,18 @@ test('a spot of an unknown kind, a path, or a file of the other kind is refused'
 	assert.throws(() => spotsOf({ a: { kind: 'Bild', file: '../a.png' } }), /kein Dateiname/);
 	assert.throws(() => spotsOf({ a: { kind: 'Bild', file: 'a.mp4' } }), /Bild als/);
 	assert.throws(() => spotsOf({ 'A b': { kind: 'Bild', file: 'a.png' } }), /keine Spot-ID/);
+});
+
+test('a spot marked on a page but missing from spots.json is named, once', () => {
+	const spots = spotsOf({ 'fenster-band': { kind: 'Bild', page: 'fenster', file: 'fenster-band.png' } });
+	const marked = [
+		{ page: 'fenster.mdx', id: 'fenster-band', kind: 'Bild' },
+		{ page: 'deuten.mdx', id: 'deuten-abschnitt', kind: 'Clip' },
+		{ page: 'deuten.mdx', id: 'deuten-abschnitt', kind: 'Clip' },
+		{ page: 'codieren.mdx', id: 'codieren-band', kind: 'Bild' },
+	];
+	assert.deepEqual(unlisted(spots, marked), ['codieren-band', 'deuten-abschnitt']);
+	assert.deepEqual(unlisted(spots, marked.slice(0, 1)), []);
 });
 
 test('a picture is named by its id, a clip with its poster', () => {

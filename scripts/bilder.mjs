@@ -14,7 +14,9 @@
 //   poster <id>.webp (needs ffmpeg).
 //
 // Files in those two folders that no spot names any more are removed: the
-// folders hold the walks' media and nothing else.
+// folders hold the walks' media and nothing else. So that a partial
+// spots.json cannot remove another page's media, nothing is copied or removed
+// while a spot marked on a page is missing from it.
 
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -75,6 +77,15 @@ export function spotsOnPages(dir) {
 			return [{ page, kind: spot[1], id: spot[2], next: next.trim() }];
 		});
 	});
+}
+
+/**
+ * The ids marked on the pages that spots.json lacks. A spots.json that lacks
+ * one is partial: copying by it would remove that spot's media.
+ */
+export function unlisted(spots, marked) {
+	const listed = new Set(spots.map(({ id }) => id));
+	return [...new Set(marked.map(({ id }) => id))].filter((id) => !listed.has(id)).sort();
 }
 
 /** Whether `line` shows the media of the spot { id, kind }: the picture, or the clip with its poster. */
@@ -139,6 +150,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 		process.exit(1);
 	}
 	const spots = spotsOf(JSON.parse(readFileSync(join(dir, 'spots.json'), 'utf8')));
+	const marked = spotsOnPages(join(ROOT, 'src/content/docs'));
+	const missing = unlisted(spots, marked);
+	if (missing.length > 0) {
+		console.error(`Auf den Seiten markiert, aber nicht in spots.json (nichts kopiert, nichts entfernt): ${missing.join(', ')}`);
+		process.exit(1);
+	}
 	mkdirSync(PICTURES, { recursive: true });
 	mkdirSync(CLIPS, { recursive: true });
 	for (const spot of spots) {
@@ -157,7 +174,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 		rmSync(path);
 		console.log(`entfernt ${relative(ROOT, path)}`);
 	}
-	const marked = new Set(spotsOnPages(join(ROOT, 'src/content/docs')).map(({ id }) => id));
-	const unmarked = spots.filter(({ id }) => !marked.has(id)).map(({ id }) => id);
+	const markedIds = new Set(marked.map(({ id }) => id));
+	const unmarked = spots.filter(({ id }) => !markedIds.has(id)).map(({ id }) => id);
 	if (unmarked.length > 0) console.warn(`Auf keiner Seite markiert: ${unmarked.join(', ')}`);
 }
