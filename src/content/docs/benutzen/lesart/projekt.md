@@ -13,7 +13,7 @@ Ein **Projekt** ist ein Ordner:
 ## Ein Projekt öffnen
 
 1. Auf der Startseite „Projekt öffnen …“ klicken. Oder: Datei → „Projekt öffnen …“
-   (Strg+O, am Mac ⌘O). Ist schon ein Projekt offen, auch „Öffnen …“ oben rechts.
+   (Strg+O, am Mac ⌘O). Ist schon ein Projekt offen, auch „Projekt öffnen …“ oben rechts.
 2. Den **Projektordner** wählen, nicht eine Datei darin.
 
 <!-- Bild | Fenster: Startseite von Lesart, kein Projekt offen | Ausgang: Startseite mit „Projekt öffnen …“, „Projekt anlegen …“, „Sitzung beitreten …“ und der Liste „Zuletzt geöffnet“ | Handlung: keine | Ende: wie Ausgang -->

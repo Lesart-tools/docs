@@ -60,12 +60,12 @@ In der Werkbank:
   „Wiederholen“ immer wieder.
 - „⤢ Fokus“ (Strg+Umschalt+↵, am Mac ⇧⌘↵) zeigt die Sequenz groß anstelle des
   Transkripts, mit den Analysen darunter. „↩ Transkript“ oder Esc führt zurück.
-- „Sequenz löschen …“ löscht sie. Oben erscheint eine Meldung mit „rückgängig“.
+- „Sequenz löschen“ löscht sie. Oben erscheint eine Meldung mit „rückgängig“.
   Eigene offene Lesarten zieht das Löschen mit zurück. Es geht nicht, solange die Sequenz
   Lesarten oder Einträge anderer hält, oder eine eigene Lesart mit Status („trägt“,
-  „fällt weg“) oder eine, auf die sich eine andere mit „weil …“ beruft. Dann den Status
-  auf „offen“ setzen, auch bei der Lesart, die sich beruft. Lesarten anderer ziehen ihre
-  Autor:innen zurück. Zusammenführen geht trotzdem.
+  „fällt weg“) oder eine, auf die sich eine andere mit „weil …“ beruft. Die Meldung nennt
+  die Lesarten, die dafür wieder auf „offen“ müssen. Lesarten und Einträge anderer ziehen
+  ihre Autor:innen zurück. Zusammenführen geht trotzdem.
 
 <!-- Bild | Fenster: Werkbank | Ausgang: „Sequenz 1“ mit Lesart A, Notiz und einem Abschnitt | Handlung: keine | Ende: wie Ausgang -->
 
@@ -108,18 +108,19 @@ Darunter stehen Einträge, ohne Status.
 ## Sequenzen ändern
 
 Unter der Werkbank öffnet „Apparat zu Zeile …“ die Daten der gewählten Zeile. Unter
-„Sequenzen“ steht jede Sequenz auf dieser Zeile, mit Anfang und Ende in Sekunden:
+„Sequenzen“ steht jede Sequenz auf dieser Zeile: „Sequenz 1“ usw. wie in der Werkbank,
+ihre Zeile, Anfang und Ende in Sekunden, darunter ihre ersten Wörter:
 
 - **Spanne ändern:** neue Wörter im Transkript markieren, dann im Apparat „Grenzen
   übernehmen“.
 - **Teilen:** ein Wort in der Sequenz anklicken, dann „Hier teilen“. Notiz und Lesarten
   bleiben beim ersten Teil.
-- **Zusammenführen:** bei den Sequenzen dieser Zeile das Kästchen anhaken („zum
-  Zusammenführen markieren“), dann „2 Sequenzen zusammenführen“ (oder mehr). Sie gehen in
+- **Zusammenführen:** bei den Sequenzen dieser Zeile „zusammenführen“ anhaken, dann
+  „2 Sequenzen zusammenführen“ (oder mehr). Sie gehen in
   der frühesten auf.
 - **Löschen:** „Löschen“.
 
-<!-- Bild | Fenster: rechte Spalte in Deuten, „Apparat zu Zeile …“ aufgeklappt | Ausgang: zwei Sequenzen auf der gewählten Zeile, beide Kästchen angehakt | Handlung: keine | Ende: „2 Sequenzen zusammenführen“ unter den Sequenzen -->
+<!-- Bild | Fenster: rechte Spalte in Deuten, „Apparat zu Zeile …“ aufgeklappt | Ausgang: zwei Sequenzen auf der gewählten Zeile, jede mit „Sequenz n“, Zeile und ersten Wörtern, beide „zusammenführen“ angehakt | Handlung: keine | Ende: „2 Sequenzen zusammenführen“ unter den Sequenzen -->
 
 Strg+Z (am Mac ⌘Z) nimmt den letzten Schritt zurück. Mehr:
 [Speichern und rückgängig machen](/docs/benutzen/lesart/speichern/).

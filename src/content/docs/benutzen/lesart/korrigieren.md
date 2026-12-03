@@ -13,11 +13,11 @@ Korrigieren geschlossen.
 Oben im Fenster „Korrigieren“ wählen. Oder: Ansicht → „Korrigieren“ (Strg+E, am Mac
 ⌘E). Dieselbe Taste wechselt zurück zu Deuten oder Codieren.
 
-Rechts steht der **Korrekturdurchgang**: wie viele unsichere Stellen, wie viele Wörter
+Rechts steht der **Korrekturgang**: wie viele unsichere Stellen, wie viele Wörter
 korrigiert. Über dem Transkript stehen die wichtigsten Tasten. „? Wie korrigieren“ (oder
 die Taste ?) zeigt alle Handgriffe.
 
-<!-- Bild | Fenster: Arbeitsplatz in Korrigieren | Ausgang: Beispielprojekt offen, Phase Korrigieren, „Wie korrigieren“ zu | Handlung: keine | Ende: Tastenzeile über dem Transkript, rechts der Korrekturdurchgang -->
+<!-- Bild | Fenster: Arbeitsplatz in Korrigieren | Ausgang: Beispielprojekt offen, Phase Korrigieren, „Wie korrigieren“ zu | Handlung: keine | Ende: Tastenzeile über dem Transkript, rechts der Korrekturgang -->
 
 ## Hören
 
@@ -65,7 +65,8 @@ Mit „Mitlaufen“ (über dem Transkript) spielt Lesart nach ↵ am nächsten W
 
 1. Die Wörter auswählen, wie oben.
 2. Im Feld unter „Sprecher“ die Sprecher:in anklicken. Mit der Tastatur: Strg+Alt+1 bis
-   Strg+Alt+9 (am Mac ⌥⌘1 bis ⌥⌘9) für die Sprecher:in an dieser Stelle der Liste.
+   Strg+Alt+9 für die Sprecher:in an dieser Stelle der Liste, solange der Cursor nicht im
+   Textfeld steht; dort tippen die Tasten ein Zeichen. Am Mac ⌥⌘1 bis ⌥⌘9, auch im Textfeld.
 3. Jemand, den die Spracherkennung nie erkannt hat: im Feld „neue Sprecher:in …“, Namen
    eintragen.
 
