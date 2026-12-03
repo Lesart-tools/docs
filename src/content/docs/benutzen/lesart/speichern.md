@@ -63,4 +63,4 @@ Im Dialog des Systems Ort und Namen wählen und bestätigen. Vorgeschlagen ist
 Die Kopie ist das Transkript mit allem, was darin gedeutet und codiert ist. Aufnahme und
 `lesart/` kommen nicht mit. Das Projekt schreibt weiter in seine eigene Datei.
 
-Bilder und Clips: Lesart am Mac, ⌘ steht für Strg, ⌥ für Alt, ⇧ für Umschalt. Sie zeigen das [Beispielprojekt](/docs/benutzen/lesart/beispielprojekt/) nach einer Folge des Resonator-Podcasts, CC BY 4.0.
+Bilder: Lesart am Mac, ⌘ steht für Strg, ⌥ für Alt, ⇧ für Umschalt. Sie zeigen das [Beispielprojekt](/docs/benutzen/lesart/beispielprojekt/) nach einer Folge des Resonator-Podcasts, CC BY 4.0.
