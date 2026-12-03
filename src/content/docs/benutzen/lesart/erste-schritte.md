@@ -27,19 +27,14 @@ deutest. Ändern: Lesart → „Dein Name …“.
 
 ## Ein Projekt öffnen
 
-Ein **Projekt** ist ein Ordner:
-
-- `<name>_enriched.json`, das Transkript,
-- `<name>_enriched_playback.wav`, die Aufnahme,
-- `lesart/`, was du schreibst. Entsteht beim ersten Öffnen.
+Ein **Projekt** ist ein Ordner mit Transkript, Aufnahme und `lesart/`; darin
+nichts umbenennen.
 
 Geöffnet wird der **Ordner**, nicht eine Datei darin: „Projekt öffnen …“
 (Strg+O, am Mac ⌘O). Danach steht er unter „Zuletzt geöffnet“.
 
 Aus losen Dateien macht „Projekt anlegen …“ einen Projektordner.
-
-Im Projektordner nichts umbenennen. Das Transkript nicht in einem anderen
-Programm bearbeiten, solange Lesart es offen hat.
+Schritt für Schritt: [Projekt öffnen und anlegen](/docs/benutzen/lesart/projekt/).
 
 ## Die Phasen
 
@@ -47,41 +42,35 @@ Oben im Fenster wählst du die Phase.
 
 - **Korrigieren:** Wörter auswählen und neu tippen oder einem anderen Sprecher
   geben. „Wie korrigieren?“ erklärt alle Handgriffe. In einer Sitzung
-  geschlossen.
+  geschlossen. Mehr: [Korrigieren](/docs/benutzen/lesart/korrigieren/).
 - **Deuten:** Über Wörter ziehen markiert eine **Sequenz**. Ihre Notiz und deine
   Lesarten schreibst du rechts in der **Werkbank**. Das Häkchen „Nebel“ über dem
   Transkript verhüllt alles nach deinem **Lesestand**, also nach dem, was du schon
-  gelesen hast.
+  gelesen hast. Mehr: [Deuten](/docs/benutzen/lesart/deuten/).
 - **Codieren:** Wörter markieren und einen **Code** geben, wie in MAXQDA. Das
   Codesystem steht rechts. „Codierungen von ‚…‘ lesen →“ zeigt alle Codierungen
-  eines Codes.
+  eines Codes. Mehr: [Codieren](/docs/benutzen/lesart/codieren/).
 - **Überblick:** das ganze Interview mit allen Analysen, auch was im Nebel liegt.
 
 Alt-Klick (am Mac ⌥-Klick) auf ein Wort spielt ab dort.
 
 ## Speichern
 
-Lesart speichert von selbst, spätestens nach etwa zehn Sekunden. Oben steht der
-Stand:
-
-- „Gespeichert“, „Gesichert“: alles sicher.
-- „Änderungen noch nicht geschrieben“: eine Korrektur ist noch nicht in der
-  Datei. Strg+S (am Mac ⌘S) speichert sofort.
-- „Nicht gespeichert“: etwas ist schiefgegangen. Der Grund steht dabei.
+Lesart speichert von selbst und zeigt oben den Stand; Strg+S (am Mac ⌘S)
+speichert sofort.
 
 Strg+Z (am Mac ⌘Z) nimmt den letzten Schritt zurück.
 
-„Kopie speichern unter …“ (Menü Datei) kopiert das Transkript mit allem, was
-darin gedeutet und codiert ist. Aufnahme und `lesart/` kommen nicht mit.
+„Kopie speichern unter …“ (Menü Datei) kopiert das Transkript ohne Aufnahme und
+`lesart/`.
+
+Mehr: [Speichern, Rückgängig, Kopie](/docs/benutzen/lesart/speichern/).
 
 ## Eine Sitzung
 
-In einer **Sitzung** deutet eine Interpretationsgruppe gemeinsam, jede Person in
-Lesart auf ihrem eigenen Rechner. Was über das Netz geht, ist verschlüsselt. Der
-Server kann es nicht lesen.
-
-**Nur Testmaterial.** Solange der Datenschutz nicht geklärt ist, kommt kein
-vertrauliches Interview in eine Sitzung.
+In einer **Sitzung** deutet eine Interpretationsgruppe gemeinsam und
+verschlüsselt, **nur mit Testmaterial**. Schritt für Schritt:
+[Sitzung](/docs/benutzen/lesart/sitzung/).
 
 **Starten:**
 
