@@ -1,0 +1,177 @@
+---
+title: Sitzung
+description: Gemeinsam deuten, jede Person auf ihrem eigenen Rechner, Ende-zu-Ende verschlüsselt.
+sidebar:
+  label: Sitzung
+---
+
+import { Aside, Steps } from '@astrojs/starlight/components';
+
+In einer [Sitzung](/docs/benutzen/lesart/begriffe/#sitzung) deutet eine
+[Interpretationsgruppe](/docs/benutzen/lesart/begriffe/#interpretationsgruppe) gemeinsam.
+Jede Person arbeitet in Lesart auf ihrem eigenen Rechner. Was über das Netz geht, ist
+Ende-zu-Ende verschlüsselt. Der [Sitzungsserver](/docs/benutzen/lesart/begriffe/#sitzungsserver)
+kann es nicht lesen.
+
+<Aside type="caution" title="Nur Testmaterial">
+Solange der Datenschutz nicht geklärt ist, bringst du kein vertrauliches Interview in eine
+Sitzung.
+</Aside>
+
+## Sitzungsserver eintragen
+
+Nur wer eine Sitzung startet, braucht den Sitzungsserver. Wer beitritt, braucht nur den
+[Einladungscode](/docs/benutzen/lesart/begriffe/#einladungscode).
+
+<Steps>
+
+1. Wähle im Menü Lesart „Sitzungsserver …“.
+2. Trage „Adresse“ und „Server-Token“ ein. Beides bekommst du direkt.
+3. Klicke auf „Übernehmen“.
+
+</Steps>
+
+Fehlt der Server, wenn du eine Sitzung startest, fragt Lesart von selbst danach.
+
+{/* <!-- Bild sitzung-sitzungsserver | Fenster: Seite „Sitzungsserver“ | Ausgang: Lesart → „Sitzungsserver …“ | Handlung: Adresse „sitzung.example.de“ eintragen, Token-Feld verdeckt ausgefüllt | Ende: beide Felder ausgefüllt, „Übernehmen“ aktiv. Nie die echte Adresse. --> */}
+
+![Seite „Sitzungsserver“: „Adresse (etwa sitzung.example.de)“ mit sitzung.example.de, „Server-Token“ verdeckt ausgefüllt, „Abbrechen“ und „Übernehmen“.](../../../../assets/lesart/sitzung-sitzungsserver.png)
+
+## Eine Sitzung starten
+
+<Steps>
+
+1. Öffne das [Projekt](/docs/benutzen/lesart/begriffe/#projekt). Wähle im Menü Sitzung
+   „Sitzung starten …“.
+2. Sind die Zeilennummern noch nicht fest, fragt Lesart „Korrektur abschließen …“.
+   Bestätige. Während der Sitzung korrigiert niemand. Siehe
+   [Zeilennummern festlegen](/docs/benutzen/lesart/korrigieren/#zeilennummern-festlegen).
+3. Wähle unter „Interpretationsgruppe“ eine Gruppe. Oder wähle „Neue
+   Interpretationsgruppe …“ und trage einen Namen ein.
+4. Wähle unter „Wo sitzt die Gruppe?“ eine der beiden Möglichkeiten:
+   - Bei „verteilt“ hören alle über ihr eigenes Gerät.
+   - Bei „im selben Raum“ spielt ein Gerät für alle.
+5. Klicke auf „Sitzung starten“.
+6. Lesart zeigt den Einladungscode (`lesart:…`). Klicke auf „Kopieren“ und gib den Code nur
+   auf einem vertraulichen Weg weiter. Wer ihn hat, kann teilnehmen und alles lesen, bis
+   die Sitzung endet.
+7. Lesart lädt Transkript, [Deutung](/docs/benutzen/lesart/begriffe/#deutung) und Aufnahme
+   verschlüsselt hoch. Bleib online, bis dort steht: „Alles Ende-zu-Ende verschlüsselt
+   hochgeladen.“
+8. Klicke auf „Weiter deuten“. Lesart schließt die Seite.
+
+</Steps>
+
+{/* <!-- Bild sitzung-sitzung-starten | Fenster: Seite „Sitzung starten“ | Ausgang: Beispielprojekt offen, Zeilennummern fest | Handlung: „Neue Interpretationsgruppe …“ wählen, „Beispielgruppe 1“ eintragen, „verteilt“ | Ende: ausgefüllte Seite, „Sitzung starten“ aktiv --> */}
+
+![Seite „Sitzung starten“: unter „Interpretationsgruppe“ „Neue Interpretationsgruppe …“ gewählt mit „Beispielgruppe 1“, unter „Wo sitzt die Gruppe?“ „verteilt (jede und jeder hört über das eigene Gerät)“ gewählt, darunter „im selben Raum (ein Gerät spielt für alle)“; „Abbrechen“ und „Sitzung starten“.](../../../../assets/lesart/sitzung-sitzung-starten.png)
+
+{/* <!-- Bild sitzung-einladungscode | Fenster: Seite „Sitzung der Gruppe „Beispielgruppe 1““ | Ausgang: Sitzung gestartet, Hochladen fertig | Handlung: keine | Ende: Einladungscode unkenntlich, „Kopieren“, „Alles Ende-zu-Ende verschlüsselt hochgeladen.“, „Sitzung beenden …“, „Sitzung verlassen“, „Weiter deuten“ --> */}
+
+![Seite „Sitzung der Gruppe „Beispielgruppe 1““: „Gestartet von Beispielperson 2 · verteilt · verbunden“, der Einladungscode unkenntlich gemacht, „Kopieren“, „Alles Ende-zu-Ende verschlüsselt hochgeladen. …“, „Sitzung beenden …“, „Sitzung verlassen“ und „Weiter deuten“.](../../../../assets/lesart/sitzung-einladungscode.png)
+
+## Einer Sitzung beitreten
+
+Für das Beitreten brauchst du weder Adresse noch Token, nur den Einladungscode.
+
+<Steps>
+
+1. Klicke auf „Sitzung beitreten …“. Der Knopf steht auf der Startseite. Im Menü Sitzung
+   steht derselbe Befehl.
+2. Füge den Einladungscode ein. Du kannst auch die ganze Nachricht einfügen, in der er kam.
+   Klicke auf „Beitreten“.
+3. Kennt Lesart deinen Namen noch nicht, fragt es danach.
+4. Lesart fragt „Mit welchem Projekt beitreten?“. Wähle eine der Möglichkeiten:
+   - Mit „Dieses Projekt verwenden“ nimmst du das passende Projekt, das Lesart bei dir
+     gefunden hat.
+   - Mit „Aus der Sitzung holen“ lädt Lesart das Projekt in einen neuen Ordner. Den
+     Speicherort wählst du beim ersten Mal. Dort legt Lesart auch alle weiteren Projekte
+     aus Sitzungen an. Trittst du kurz nach dem Start bei, fehlt der Knopf noch. Dann
+     steht dort, dass er erscheint, sobald das Projekt hochgeladen ist. Er erscheint dann
+     von selbst.
+   - „Dieses Projekt aktualisieren“ bietet Lesart an, wenn jemand das Transkript seit
+     eurer letzten Sitzung korrigiert hat. Lesart übernimmt dann die Korrekturen. Deine
+     Deutungen bleiben.
+   - Mit „Anderes Projekt wählen …“ wählst du das Projekt, wenn es bei dir in einem anderen
+     Ordner liegt.
+
+</Steps>
+
+Kommt die Aufnahme aus der Sitzung, spielt Lesart erst, wenn sie ganz da ist. Oben in der
+Leiste steht, wie weit sie geladen ist.
+
+{/* <!-- Bild sitzung-mit-welchem-projekt | Fenster: Seite „Mit welchem Projekt beitreten?“ | Ausgang: Einladungscode eingefügt, kein Projekt bei der beitretenden Person | Handlung: keine | Ende: Seite mit „Aus der Sitzung holen“ und „Anderes Projekt wählen …“ --> */}
+
+![Seite „Mit welchem Projekt beitreten?“: Lesart hat kein Projekt mit dem Transkript der Gruppe „Beispielgruppe 1“ gefunden; darunter „Aus der Sitzung holen“, „Anderes Projekt wählen …“ und „Abbrechen“.](../../../../assets/lesart/sitzung-mit-welchem-projekt.png)
+
+{/* <!-- Clip sitzung-beitreten | Fenster: Startseite, dann Seite „Sitzung beitreten“, dann „Mit welchem Projekt beitreten?“, dann Arbeitsplatz | Ausgang: Startseite einer zweiten Person ohne das Projekt, Sitzung „Beispielgruppe 1“ läuft | Handlung: „Sitzung beitreten …“, Einladungscode einfügen (unkenntlich), „Beitreten“, „Aus der Sitzung holen“ | Ende: Arbeitsplatz in Deuten, oben „Sitzung „Beispielgruppe 1“ · verbunden“ und der Ladestand der Aufnahme --> */}
+
+<video src="/docs/lesart/sitzung-beitreten.mp4" poster="/docs/lesart/sitzung-beitreten.webp" width="1440" height="900" controls loop muted playsinline preload="none" aria-label="Clip: Auf der Startseite „Sitzung beitreten …“, den Einladungscode einfügen (unkenntlich), „Beitreten“, dann „Aus der Sitzung holen“. Der Arbeitsplatz öffnet sich in Deuten mit „Gruppe · 2 · Moderation: Beispielperson 2“ und „Sitzung „Beispielgruppe 1“ · verbunden“; „Audio lädt“ zählt hoch, das Transkript liegt noch im Nebel der Gruppe."></video>
+
+## In der Sitzung
+
+Oben in der Leiste steht „Sitzung „…“ · verbunden“. Ein Klick darauf öffnet die Seite mit
+dem Einladungscode.
+
+Daneben zeigt „Gruppe · …“, wer da ist und wer die
+[Moderation](/docs/benutzen/lesart/begriffe/#moderation) hat. Mit „Moderation übernehmen“
+übernimmst du sie. Lesart fragt niemanden.
+
+Wer die Moderation hat, setzt mit „Gruppe hierher“ in der Werkbank die Sequenz, an der die
+Gruppe ist. Alle anderen sehen „● Gruppe ist hier“ an dieser Sequenz. Oder sie sehen über
+dem Transkript „Gruppe ist bei Sequenz Z. … → hin“. Niemandes Ansicht springt.
+
+### Lesarten als Entwurf
+
+In einer Sitzung schreibst du eine Lesart zuerst als
+[Entwurf](/docs/benutzen/lesart/begriffe/#entwurf). Nur du siehst ihn. Das Feld sagt
+„(erst nur bei dir)“. Unter „Deine Entwürfe“ macht „zeigen“ einen Entwurf zur Lesart für
+alle. „alle zeigen“ zeigt alle auf einmal. Mit × verwirfst du einen Entwurf.
+
+Auch zwischen den Sitzungen schreibst du an den Sequenzen deiner Gruppe Entwürfe. „zeigen“
+geht dann erst in der nächsten Sitzung der Gruppe.
+
+{/* <!-- Bild sitzung-entwuerfe | Fenster: Werkbank in Deuten während einer Sitzung | Ausgang: „Sequenz 1“ in der Werkbank, ein Entwurf „Beispiel-Lesart 2“ geschrieben | Handlung: keine | Ende: Lesartenfeld mit „(erst nur bei dir)“, darunter „Deine Entwürfe“ mit „Beispiel-Lesart 2“, „zeigen“ und × --> */}
+
+![Werkbank in einer Sitzung: „Sequenz 1“ mit „● Gruppe ist hier“ und „▶ für alle abspielen“; das Lesartenfeld „eine Lesart … ↵ (erst nur bei dir)“, darunter „Deine Entwürfe · nur bei dir“ mit „Beispiel-Lesart 2“, „zeigen“ und ×.](../../../../assets/lesart/sitzung-entwuerfe.png)
+
+### Nebel in der Sitzung
+
+Über dem Transkript wählst du beim „Nebel“ zwischen „aus“, „eigener Lesestand“ und
+„Lesestand der Gruppe“. Die Moderation hat dazu „für die Gruppe lesen“. Ist es angehakt,
+liest ↓ die nächste Zeile für alle, die dem Lesestand der Gruppe folgen.
+
+### Hören in der Sitzung
+
+In der Werkbank spielt „▶ für alle abspielen“ die Sequenz auf jedem Gerät. „❚❚ für alle
+anhalten“ hält sie an. Unter dem Player legt „mithören“ fest, ob es auf deinem Gerät
+mitspielt, siehe [Mithören](/docs/benutzen/lesart/begriffe/#mithören). Im selben Raum
+genügt ein Gerät mit Lautsprecher.
+
+{/* <!-- Bild sitzung-in-der-sitzung | Fenster: Arbeitsplatz in Deuten während einer Sitzung | Ausgang: Sitzung „Beispielgruppe 1“ verbunden, drei Personen, du moderierst, Sequenz mit „● Gruppe ist hier“ | Handlung: keine | Ende: oben der Sitzungschip, „Gruppe · 3 · Moderation: du“, in der Werkbank „▶ für alle abspielen“, unter dem Player „mithören“ --> */}
+
+![Arbeitsplatz in Deuten während einer Sitzung: oben „Gruppe · 3 · Moderation: du“ und „Sitzung „Beispielgruppe 1“ · verbunden“; über dem Transkript „Nebel“ mit der Auswahl „aus“ und „für die Gruppe lesen“; unter dem Player „mithören“; in der Werkbank „Sequenz 1“ mit „● Gruppe ist hier“ und „▶ für alle abspielen“.](../../../../assets/lesart/sitzung-in-der-sitzung.png)
+
+## Verlassen und beenden
+
+Wähle im Menü Sitzung „Einladungscode, verlassen, beenden …“, oder klicke oben in der
+Leiste auf die Sitzung. Dann hast du zwei Möglichkeiten:
+
+- Mit „Sitzung verlassen“ gehst nur du. Mit dem Einladungscode kommst du zurück, bis die
+  Sitzung endet.
+- Mit „Sitzung beenden …“ endet die Sitzung für alle. Lesart fragt „Sitzung für alle
+  beenden?“. Klicke auf „Für alle beenden“. Lesart speichert bei allen. Der Einladungscode
+  öffnet danach nichts mehr, und der Server löscht die Sitzung.
+
+## Wieder beitreten
+
+Hast du die Sitzung verlassen, Lesart neu gestartet oder ist Lesart abgestürzt, öffne das
+Projekt. Oben in der Leiste steht dann „Sitzung „…“ läuft noch – wieder beitreten“. Klicke
+darauf. Was du inzwischen geschrieben hast, geht mit.
+
+{/* <!-- Bild sitzung-wieder-beitreten | Fenster: obere Leiste | Ausgang: Beispielprojekt nach „Sitzung verlassen“ wieder geöffnet, Sitzung „Beispielgruppe 1“ läuft | Handlung: keine | Ende: „Sitzung „Beispielgruppe 1“ läuft noch – wieder beitreten“ neben dem Speicherstand --> */}
+
+![Obere Leiste: neben dem Speicherstand „Gespeichert“ steht „Sitzung „Beispielgruppe 1“ läuft noch – wieder beitreten“.](../../../../assets/lesart/sitzung-wieder-beitreten.png)
+
+Du kannst auch mit dem Einladungscode wieder beitreten, wie unter
+[Einer Sitzung beitreten](#einer-sitzung-beitreten).

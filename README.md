@@ -21,4 +21,20 @@ sie aus der gleichnamigen Umgebungsvariable, ohne sie wird nicht geprüft.
 
 ## Lizenz
 
-Die Texte stehen unter [CC BY 4.0](LICENSE).
+Texte, Bilder und Clips stehen unter [CC BY 4.0](LICENSE). Die Bilder und Clips zeigen ein
+Beispielprojekt nach RES086 des Resonator-Podcasts (Holger Klein/Helmholtz-Gemeinschaft,
+CC BY 4.0), siehe [Beispielprojekt](https://lesart-tools.github.io/docs/benutzen/lesart/beispielprojekt/).
+
+## Bilder und Clips
+
+Sie entstehen in Lesarts Rundgängen für die Anleitung und werden von dort kopiert:
+
+```bash
+node scripts/bilder.mjs <Ordner mit spots.json>
+```
+
+Jede Datei heißt wie ihr Spot, das Wort nach „Bild“ oder „Clip“ im Kommentar
+`<!-- Bild <id> | … -->`: Bilder als `src/assets/lesart/<id>.png`, Clips als
+`public/lesart/<id>.mp4` mit Standbild `<id>.webp` (braucht ffmpeg). Dateien, die kein Spot
+mehr nennt, entfernt das Skript. Jedes Bild und jeder Clip steht direkt unter seinem
+Kommentar; `npm test` prüft das.

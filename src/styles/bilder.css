@@ -1,0 +1,5 @@
+/* The guide's pictures and clips: a hairline frame, since most are white on white. */
+.sl-markdown-content :is(img, video):not(:where(.not-content *)) {
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 0.5rem;
+}

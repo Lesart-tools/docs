@@ -21,15 +21,24 @@ export default defineConfig({
 					items: [
 						{
 							label: 'Lesart',
-							// In the order of the work; „Erste Schritte“ is the short entry.
+							// The overview and the short path first, then in the order of the
+							// work; the pages to look things up in last.
 							items: [
+								'benutzen/lesart',
 								'benutzen/lesart/erste-schritte',
+								'benutzen/lesart/installieren',
 								'benutzen/lesart/projekt',
+								'benutzen/lesart/fenster',
 								'benutzen/lesart/korrigieren',
 								'benutzen/lesart/deuten',
 								'benutzen/lesart/codieren',
+								'benutzen/lesart/ueberblick',
 								'benutzen/lesart/sitzung',
 								'benutzen/lesart/speichern',
+								'benutzen/lesart/tasten',
+								'benutzen/lesart/begriffe',
+								// Where the pictures and clips come from, and their licence.
+								'benutzen/lesart/beispielprojekt',
 							],
 						},
 					],
@@ -37,6 +46,8 @@ export default defineConfig({
 				// Reserved, added with their first page: „Sitzungsserver betreiben“
 				// (betreiben/) and „Entwickeln“ (entwickeln/).
 			],
+			// Frames the pictures and clips, so a white crop stands apart from the page.
+			customCss: ['./src/styles/bilder.css'],
 			components: {
 				Footer: './src/components/Footer.astro',
 			},
